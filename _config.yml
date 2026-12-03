@@ -15,7 +15,7 @@ title                    : "Saskia Thomi"
 title_separator          : "-"
 name                     : &name "Saskia Thomi"
 description              : &description "Postdoktorandin an der Universität Freiburg i.Ü. mit Forschungsschwerpunkten im Familienrecht, Erbrecht, Religionsrecht, Care-Arbeit und Gleichstellungsfragen."
-url                      : https://saskiathomi.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
+url                      : https://saskiathomi.ch # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "saskiathomi/saskiathomi.github.io"
 
