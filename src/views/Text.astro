@@ -1,0 +1,44 @@
+---
+// Research and CV: a translated Markdown page, shaped into tiles or dated rows by
+// src/lib/page-sections.mjs; the CV adds the generated lists.
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { detailHref, formatDate, page, sorted, type ListKind } from '../lib/content';
+import { t, type Lang } from '../i18n';
+
+interface Props { lang: Lang; name: 'research' | 'cv'; }
+const { lang, name } = Astro.props;
+const entry = await page(lang, name);
+const { Content } = await render(entry);
+const lists: ListKind[] = name === 'cv' ? ['publications', 'talks', 'teaching', 'media'] : [];
+const data = await Promise.all(lists.map((k) => sorted(k)));
+---
+<Base lang={lang} route={`/${name}/`} title={entry.data.title} current={name}>
+  <div class="page">
+    <header class="page-head"><h1 class="page-title">{entry.data.title}</h1></header>
+    {name === 'research' ? (
+      <div class="tiles"><Content /></div>
+    ) : (
+      <div class="cv">
+        <Content />
+        {lists.map((kind, i) => (
+          <section class="cv-section">
+            <h2>{t(lang, kind)}</h2>
+            <div class="cv-body">
+              <ul class="cv-entries">
+                {data[i].map((e: any) => (
+                  <li class="cv-entry">
+                    <span class="stamp cv-when">{formatDate(e.data.date, lang)}</span>
+                    <div class="cv-what">
+                      <p class="cv-head"><a href={detailHref(lang, kind, e)}>{e.data.title}</a>{e.data.venue && <>, {e.data.venue}</>}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ))}
+      </div>
+    )}
+  </div>
+</Base>

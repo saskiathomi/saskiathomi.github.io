@@ -1,0 +1,28 @@
+---
+import Icon from './Icon.astro';
+import { t, type Lang } from '../i18n';
+interface Props { lang: Lang; text: string; }
+const { lang, text } = Astro.props;
+---
+<button type="button" class="btn btn--small btn--quiet copy-cite" data-text={text} data-done={t(lang, 'copied')}>
+  <Icon name="copy" /> <span>{t(lang, 'copy')}</span>
+</button>
+
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>('.copy-cite')) {
+    button.addEventListener('click', async () => {
+      const label = button.querySelector('span');
+      if (!label) return;
+      const original = label.textContent;
+      try {
+        await navigator.clipboard.writeText(button.dataset.text ?? '');
+        label.textContent = button.dataset.done ?? '✓';
+      } catch {
+        // Clipboard blocked: select the citation text on the page instead.
+        const cite = button.closest('article, li')?.querySelector('.citation');
+        if (cite) window.getSelection()?.selectAllChildren(cite);
+      }
+      setTimeout(() => (label.textContent = original), 2000);
+    });
+  }
+</script>

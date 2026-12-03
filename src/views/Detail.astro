@@ -1,0 +1,34 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import CopyCitation from '../components/CopyCitation.astro';
+import { detailBase, formatDate, slugOf, type ListKind } from '../lib/content';
+import { path, t, type Key, type Lang } from '../i18n';
+
+interface Props { lang: Lang; kind: ListKind; entry: CollectionEntry<ListKind>; }
+const { lang, kind, entry } = Astro.props;
+const d = entry.data as any;
+const { Content } = await render(entry);
+const kindLabel = t(lang, ({ publications: 'kind_publication', talks: 'kind_talk', teaching: 'kind_teaching', media: 'kind_media' } as Record<ListKind, Key>)[kind]);
+const where = [d.type, d.venue, d.location].filter(Boolean).join(' · ');
+const url = d.paperurl ?? d.link;
+---
+<Base lang={lang} route={`${detailBase[kind]}${slugOf(entry)}/`} title={d.title} description={d.excerpt} current={kind}>
+  <div class="page">
+    <article class="record detail">
+      <p class="stamp"><time datetime={d.date.toISOString().slice(0, 10)}>{formatDate(d.date, lang)}</time> · {kindLabel}</p>
+      <h1>{d.title}</h1>
+      {where && <p class="record-where">{where}</p>}
+      <div class="prose"><Content /></div>
+      {d.citation && <p class="citation">{d.citation}</p>}
+      {(d.citation || url) && (
+        <div class="record-actions">
+          {d.citation && <CopyCitation lang={lang} text={d.citation} />}
+          {url && <a class="btn btn--small btn--quiet" href={url}>{t(lang, d.paperurl ? 'read' : 'open')} <Icon name="external" /></a>}
+        </div>
+      )}
+    </article>
+    <a class="back" href={path(lang, `/${kind}/`)}><Icon name="arrow" /> {t(lang, kind)}</a>
+  </div>
+</Base>

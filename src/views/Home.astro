@@ -1,0 +1,64 @@
+---
+import { Image } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import portrait from '../assets/portrait.jpg';
+import { formatDate, news, page } from '../lib/content';
+import { path, t, type Lang } from '../i18n';
+import { site } from '../site';
+
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const home = await page(lang, 'home');
+const { Content } = await render(home);
+const items = await news(lang, 4);
+---
+<Base lang={lang} route="/" tabs={false}>
+  <section class="home" aria-labelledby="name">
+    <figure class="portrait">
+      <Image src={portrait} alt="Saskia Thomi" widths={[240, 400, 640]} sizes="(min-width: 76em) 17rem, (min-width: 64em) 15rem, (min-width: 40em) 11rem, 6.5rem" loading="eager" fetchpriority="high" />
+    </figure>
+    <div class="home-name">
+      <h1 id="name">Dr. Saskia Thomi</h1>
+    </div>
+    <div class="home-intro">
+      <p class="tagline">{home.data.tagline}</p>
+      {home.data.currently && (
+        <div class="currently">
+          <h2 class="stamp">{t(lang, 'currently')}</h2>
+          <ul>{home.data.currently.map((line) => <li>{line}</li>)}</ul>
+        </div>
+      )}
+      <div class="home-actions">
+        <a class="btn" href={`mailto:${site.email}`}><Icon name="mail" /> {t(lang, 'contact')}</a>
+        <a class="btn btn--quiet" href={path(lang, '/cv/')}>{t(lang, 'cv')}</a>
+        <a class="text-link" href={site.orcid}>ORCID <Icon name="external" /></a>
+      </div>
+    </div>
+    <section class="home-news" aria-labelledby="recent">
+      <h2 id="recent" class="stamp home-news-title">{t(lang, 'recent')}</h2>
+      <ul class="news">
+        {items.map((item) => (
+          <li class="news-item">
+            <p class="stamp">
+              <time datetime={item.date.toISOString().slice(0, 10)}>{formatDate(item.date, lang)}</time>
+              {' · '}{t(lang, item.kind)}
+              {item.upcoming && <span class="upcoming">{t(lang, 'upcoming')}</span>}
+            </p>
+            <h3 class="news-title">
+              {item.href ? <a href={item.href}>{item.title}</a> : item.title}
+            </h3>
+            {item.where && <p class="record-where">{item.where}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  </section>
+  <section class="about" aria-labelledby="about">
+    <div class="about-grid">
+      <h2 id="about" class="section-title">{t(lang, 'about')}</h2>
+      <div class="prose"><Content /></div>
+    </div>
+  </section>
+</Base>

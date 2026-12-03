@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import CopyCitation from '../components/CopyCitation.astro';
+import { detailHref, formatDate, isUpcoming, sorted, type ListKind } from '../lib/content';
+import { t, type Key, type Lang } from '../i18n';
+
+interface Props { lang: Lang; kind: ListKind; }
+const { lang, kind } = Astro.props;
+const items = await sorted(kind);
+
+// Publications are grouped by category, in this order; everything else is one list.
+const order = ['dissertation', 'books', 'manuscripts', 'conferences'] as const;
+const groups =
+  kind === 'publications'
+    ? order
+        .map((c) => ({ title: t(lang, `cat_${c}` as Key), items: items.filter((e: any) => e.data.category === c) }))
+        .filter((g) => g.items.length)
+    : [{ title: '', items }];
+const note = t(lang, 'germanOnly');
+---
+<Base lang={lang} route={`/${kind}/`} title={t(lang, kind)} current={kind}>
+  <div class="page">
+    <header class="page-head">
+      <h1 class="page-title">{t(lang, kind)}</h1>
+      {note && <p class="page-note">{note}</p>}
+    </header>
+    {groups.map((group) => (
+      <section class="group">
+        {group.title && <h2 class="group-title">{group.title}</h2>}
+        <ul class="records">
+          {group.items.map((e: any) => {
+            const d = e.data;
+            const where = [d.type, d.venue, d.location].filter(Boolean).join(' · ');
+            return (
+              <li>
+                <article class="record record--row">
+                  <p class="stamp">
+                    <time datetime={d.date.toISOString().slice(0, 10)}>{formatDate(d.date, lang)}</time>
+                    {kind === 'talks' && isUpcoming(d.date) && <><br /><span class="upcoming">{t(lang, 'upcoming')}</span></>}
+                  </p>
+                  <div>
+                    <h3 class="record-title"><a class="record-link" href={detailHref(lang, kind, e)}>{d.title}</a></h3>
+                    {where && <p class="record-where">{where}</p>}
+                    {d.excerpt && <p class="record-text">{d.excerpt}</p>}
+                    {(d.citation || d.paperurl || d.link) && (
+                      <div class="record-actions">
+                        {d.citation && <CopyCitation lang={lang} text={d.citation} />}
+                        {(d.paperurl || d.link) && (
+                          <a class="btn btn--small btn--quiet" href={d.paperurl ?? d.link}>
+                            {t(lang, d.paperurl ? 'read' : 'open')} <Icon name="external" />
+                          </a>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                </article>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T20:29:17.508478+00:00",
+  "title": "Design System: Saskia Thomi",
+  "extensions": {
+    "colorMeta": {
+      "pressboard": {
+        "role": "primary",
+        "displayName": "Aubergine Pressboard",
+        "tonalRamp": [
+          "oklch(15% 0.073 305.4)",
+          "oklch(25% 0.092 305.4)",
+          "oklch(35% 0.111 305.4)",
+          "oklch(45% 0.112 305.4)",
+          "oklch(55% 0.112 305.4)",
+          "oklch(65% 0.111 305.4)",
+          "oklch(80% 0.083 305.4)",
+          "oklch(95% 0.054 305.4)"
+        ]
+      },
+      "guide-1": {
+        "role": "primary",
+        "displayName": "Guide Purple 1",
+        "tonalRamp": [
+          "oklch(15% 0.101 306.7)",
+          "oklch(25% 0.126 306.7)",
+          "oklch(35% 0.152 306.7)",
+          "oklch(45% 0.154 306.7)",
+          "oklch(55% 0.154 306.7)",
+          "oklch(65% 0.152 306.7)",
+          "oklch(80% 0.114 306.7)",
+          "oklch(95% 0.075 306.7)"
+        ]
+      },
+      "guide-2": {
+        "role": "primary",
+        "displayName": "Guide Purple 2",
+        "tonalRamp": [
+          "oklch(15% 0.106 309.3)",
+          "oklch(25% 0.133 309.3)",
+          "oklch(35% 0.160 309.3)",
+          "oklch(45% 0.162 309.3)",
+          "oklch(55% 0.162 309.3)",
+          "oklch(65% 0.160 309.3)",
+          "oklch(80% 0.119 309.3)",
+          "oklch(95% 0.078 309.3)"
+        ]
+      },
+      "guide-3": {
+        "role": "primary",
+        "displayName": "Guide Purple 3",
+        "tonalRamp": [
+          "oklch(15% 0.109 309.8)",
+          "oklch(25% 0.137 309.8)",
+          "oklch(35% 0.166 309.8)",
+          "oklch(45% 0.168 309.8)",
+          "oklch(55% 0.168 309.8)",
+          "oklch(65% 0.166 309.8)",
+          "oklch(80% 0.123 309.8)",
+          "oklch(95% 0.081 309.8)"
+        ]
+      },
+      "guide-4": {
+        "role": "primary",
+        "displayName": "Guide Purple 4",
+        "tonalRamp": [
+          "oklch(15% 0.112 310.1)",
+          "oklch(25% 0.141 310.1)",
+          "oklch(35% 0.169 310.1)",
+          "oklch(45% 0.171 310.1)",
+          "oklch(55% 0.171 310.1)",
+          "oklch(65% 0.169 310.1)",
+          "oklch(80% 0.126 310.1)",
+          "oklch(95% 0.083 310.1)"
+        ]
+      },
+      "stamp": {
+        "role": "primary",
+        "displayName": "Stamp Lavender",
+        "tonalRamp": [
+          "oklch(15% 0.067 308.3)",
+          "oklch(25% 0.084 308.3)",
+          "oklch(35% 0.101 308.3)",
+          "oklch(45% 0.102 308.3)",
+          "oklch(55% 0.102 308.3)",
+          "oklch(65% 0.101 308.3)",
+          "oklch(80% 0.075 308.3)",
+          "oklch(95% 0.050 308.3)"
+        ]
+      },
+      "link-hover": {
+        "role": "neutral",
+        "displayName": "Link Glow",
+        "tonalRamp": [
+          "oklch(15% 0.028 309.3)",
+          "oklch(25% 0.036 309.3)",
+          "oklch(35% 0.043 309.3)",
+          "oklch(45% 0.044 309.3)",
+          "oklch(55% 0.044 309.3)",
+          "oklch(65% 0.043 309.3)",
+          "oklch(80% 0.032 309.3)",
+          "oklch(95% 0.021 309.3)"
+        ]
+      },
+      "drawer": {
+        "role": "neutral",
+        "displayName": "Night Drawer",
+        "tonalRamp": [
+          "oklch(15% 0.009 298.3)",
+          "oklch(25% 0.011 298.3)",
+          "oklch(35% 0.014 298.3)",
+          "oklch(45% 0.014 298.3)",
+          "oklch(55% 0.014 298.3)",
+          "oklch(65% 0.014 298.3)",
+          "oklch(80% 0.010 298.3)",
+          "oklch(95% 0.007 298.3)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "tonalRamp": [
+          "oklch(15% 0.011 300.4)",
+          "oklch(25% 0.014 300.4)",
+          "oklch(35% 0.017 300.4)",
+          "oklch(45% 0.017 300.4)",
+          "oklch(55% 0.017 300.4)",
+          "oklch(65% 0.017 300.4)",
+          "oklch(80% 0.013 300.4)",
+          "oklch(95% 0.008 300.4)"
+        ]
+      },
+      "heading": {
+        "role": "neutral",
+        "displayName": "Heading Lavender-White",
+        "tonalRamp": [
+          "oklch(15% 0.015 308.2)",
+          "oklch(25% 0.019 308.2)",
+          "oklch(35% 0.023 308.2)",
+          "oklch(45% 0.023 308.2)",
+          "oklch(55% 0.023 308.2)",
+          "oklch(65% 0.023 308.2)",
+          "oklch(80% 0.017 308.2)",
+          "oklch(95% 0.011 308.2)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.008 306.0)",
+          "oklch(25% 0.010 306.0)",
+          "oklch(35% 0.013 306.0)",
+          "oklch(45% 0.013 306.0)",
+          "oklch(55% 0.013 306.0)",
+          "oklch(65% 0.013 306.0)",
+          "oklch(80% 0.009 306.0)",
+          "oklch(95% 0.006 306.0)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "tonalRamp": [
+          "oklch(15% 0.018 304.7)",
+          "oklch(25% 0.023 304.7)",
+          "oklch(35% 0.028 304.7)",
+          "oklch(45% 0.028 304.7)",
+          "oklch(55% 0.028 304.7)",
+          "oklch(65% 0.028 304.7)",
+          "oklch(80% 0.021 304.7)",
+          "oklch(95% 0.014 304.7)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "oklch(15% 0.015 302.6)",
+          "oklch(25% 0.019 302.6)",
+          "oklch(35% 0.023 302.6)",
+          "oklch(45% 0.024 302.6)",
+          "oklch(55% 0.024 302.6)",
+          "oklch(65% 0.023 302.6)",
+          "oklch(80% 0.017 302.6)",
+          "oklch(95% 0.011 302.6)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "tonalRamp": [
+          "oklch(15% 0.023 303.1)",
+          "oklch(25% 0.028 303.1)",
+          "oklch(35% 0.034 303.1)",
+          "oklch(45% 0.035 303.1)",
+          "oklch(55% 0.035 303.1)",
+          "oklch(65% 0.034 303.1)",
+          "oklch(80% 0.026 303.1)",
+          "oklch(95% 0.017 303.1)"
+        ]
+      },
+      "quiet-border": {
+        "role": "neutral",
+        "displayName": "Quiet Border",
+        "tonalRamp": [
+          "oklch(15% 0.028 304.8)",
+          "oklch(25% 0.035 304.8)",
+          "oklch(35% 0.042 304.8)",
+          "oklch(45% 0.042 304.8)",
+          "oklch(55% 0.042 304.8)",
+          "oklch(65% 0.042 304.8)",
+          "oklch(80% 0.031 304.8)",
+          "oklch(95% 0.021 304.8)"
+        ]
+      },
+      "mark-wash": {
+        "role": "neutral",
+        "displayName": "Mark Wash",
+        "tonalRamp": [
+          "oklch(15% 0.037 305.7)",
+          "oklch(25% 0.047 305.7)",
+          "oklch(35% 0.056 305.7)",
+          "oklch(45% 0.057 305.7)",
+          "oklch(55% 0.057 305.7)",
+          "oklch(65% 0.056 305.7)",
+          "oklch(80% 0.042 305.7)",
+          "oklch(95% 0.028 305.7)"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "Pressboard Light",
+        "tonalRamp": [
+          "oklch(15% 0.009 308.3)",
+          "oklch(25% 0.012 308.3)",
+          "oklch(35% 0.014 308.3)",
+          "oklch(45% 0.014 308.3)",
+          "oklch(55% 0.014 308.3)",
+          "oklch(65% 0.014 308.3)",
+          "oklch(80% 0.011 308.3)",
+          "oklch(95% 0.007 308.3)"
+        ]
+      },
+      "on-dark-2": {
+        "role": "neutral",
+        "displayName": "Pressboard Muted",
+        "tonalRamp": [
+          "oklch(15% 0.026 308.7)",
+          "oklch(25% 0.033 308.7)",
+          "oklch(35% 0.039 308.7)",
+          "oklch(45% 0.040 308.7)",
+          "oklch(55% 0.040 308.7)",
+          "oklch(65% 0.039 308.7)",
+          "oklch(80% 0.029 308.7)",
+          "oklch(95% 0.019 308.7)"
+        ]
+      },
+      "focus-on-dark": {
+        "role": "neutral",
+        "displayName": "Focus Lilac",
+        "tonalRamp": [
+          "oklch(15% 0.061 318.7)",
+          "oklch(25% 0.077 318.7)",
+          "oklch(35% 0.092 318.7)",
+          "oklch(45% 0.093 318.7)",
+          "oklch(55% 0.093 318.7)",
+          "oklch(65% 0.092 318.7)",
+          "oklch(80% 0.069 318.7)",
+          "oklch(95% 0.045 318.7)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "tonalRamp": [
+          "oklch(15% 0.004 89.9)",
+          "oklch(25% 0.004 89.9)",
+          "oklch(35% 0.004 89.9)",
+          "oklch(45% 0.004 89.9)",
+          "oklch(55% 0.004 89.9)",
+          "oklch(65% 0.004 89.9)",
+          "oklch(80% 0.004 89.9)",
+          "oklch(95% 0.004 89.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Her name on the home page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Tile, section, CV and About headings."
+      },
+      "guide": {
+        "displayName": "Guide",
+        "purpose": "Topic tab labels on inner pages."
+      },
+      "record-title": {
+        "displayName": "Record Title",
+        "purpose": "Titles in the recent list and on records."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The one-line positioning."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 68ch max."
+      },
+      "interface": {
+        "displayName": "Interface",
+        "purpose": "Brand, menu, buttons, text links, footer."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Dates, kinds, Upcoming mark, short labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "resting-ring",
+        "value": "0 0 0 1px #36313e",
+        "purpose": "Tiles, records and the citation block at rest."
+      },
+      {
+        "name": "lift",
+        "value": "0 2px 4px rgb(0 0 0 / 0.3), 0 14px 30px rgb(8 4 14 / 0.55)",
+        "purpose": "A record on hover or focus, the open mobile menu, the portrait."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "House ease for all lifts and colour shifts."
+      },
+      {
+        "name": "lift",
+        "value": "260ms",
+        "purpose": "Tab (4px) and record (3px) lift."
+      },
+      {
+        "name": "button",
+        "value": "200ms",
+        "purpose": "Button fill, border and link colour shift."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "Under prefers-reduced-motion all transitions and lifts are removed."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40em"
+      },
+      {
+        "name": "tabs",
+        "value": "48em"
+      },
+      {
+        "name": "tiles",
+        "value": "56em"
+      },
+      {
+        "name": "menu",
+        "value": "60em"
+      },
+      {
+        "name": "lg",
+        "value": "64em"
+      },
+      {
+        "name": "xl",
+        "value": "76em"
+      },
+      {
+        "name": "max",
+        "value": "86em"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action (contact); guide-2 fill, guide-4 on hover.",
+      "html": "<div style=\"background:#1b1920;padding:24px\"><a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 20 20\" width=\"1em\" height=\"1em\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"14\" height=\"10\" rx=\"1\"/><path d=\"m3.5 5.5 6.5 5 6.5-5\"/></svg> Kontakt für Referate &amp; Medien</a></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.05rem;border:2px solid #6a2c91;border-radius:4px;font:600 .95rem/1.2 'Source Sans 3',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color 200ms cubic-bezier(.16,1,.3,1),border-color 200ms cubic-bezier(.16,1,.3,1),color 200ms cubic-bezier(.16,1,.3,1);} .ds-btn:focus-visible{outline:2px solid #c6a2e6;outline-offset:3px;} .ds-btn-primary{background:#6a2c91;color:#fff;} .ds-btn-primary:hover{background:#7d3aa6;border-color:#7d3aa6;color:#fff;}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action (CV) on the dark drawer.",
+      "html": "<div style=\"background:#1b1920;padding:24px\"><a class=\"ds-btn ds-btn-quiet\" href=\"#\">Lebenslauf</a></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.05rem;border:2px solid #6a2c91;border-radius:4px;font:600 .95rem/1.2 'Source Sans 3',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color 200ms cubic-bezier(.16,1,.3,1),border-color 200ms cubic-bezier(.16,1,.3,1),color 200ms cubic-bezier(.16,1,.3,1);} .ds-btn:focus-visible{outline:2px solid #c6a2e6;outline-offset:3px;} .ds-btn-quiet{background:transparent;border-color:#5a4f68;color:#f1e9f9;} .ds-btn-quiet:hover{background:rgb(241 233 249/.07);border-color:#c6a2e6;}"
+    },
+    {
+      "name": "Guide Tabs",
+      "kind": "nav",
+      "refersTo": "guide-tab",
+      "description": "The four research topics on inner pages; slim, labels only.",
+      "html": "<div style=\"background:#3d1a5b;padding:24px 24px 0\"><nav class=\"ds-tabs\"><a class=\"ds-tab\" href=\"#\">Care-Arbeit</a><a class=\"ds-tab\" href=\"#\">Erbrecht</a><a class=\"ds-tab\" href=\"#\">Lebensformen</a><a class=\"ds-tab\" href=\"#\">Religionsrecht</a></nav><div style=\"background:#1b1920;height:24px\"></div></div>",
+      "css": ".ds-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;} .ds-tab{padding:.75rem 1rem .8rem;border-radius:10px 10px 0 0;background:#6a2c91;color:#fff;font:600 1.15rem/1.15 'Source Serif 4 Variable',Georgia,serif;letter-spacing:-.01em;text-decoration:none;transition:transform 260ms cubic-bezier(.16,1,.3,1);} .ds-tab:nth-child(2){background:#74339c;} .ds-tab:nth-child(3){background:#7d3aa6;} .ds-tab:nth-child(4){background:#5b2484;} .ds-tab:hover{transform:translateY(-4px);} .ds-tab:focus-visible{outline:2px solid #f2c4ff;outline-offset:3px;}"
+    },
+    {
+      "name": "Recent Rows",
+      "kind": "custom",
+      "refersTo": "stamp",
+      "description": "Home page recent items: plain rows on hairlines, no box.",
+      "html": "<div style=\"background:#1b1920;padding:24px\"><ul class=\"ds-news\"><li><p class=\"ds-stamp\">23. Nov. 2026 · Referat</p><h3><a href=\"#\">Diskrepanz zwischen Recht und Realität – Grosseltern im Familienrecht</a></h3><p class=\"ds-where\">Basel</p></li><li><p class=\"ds-stamp\">Okt. 2026 · Publikation</p><h3><a href=\"#\">Entwicklungen im Familienrecht (1/2)</a></h3><p class=\"ds-where\">Schweizerische Juristen-Zeitung (SJZ)</p></li></ul></div>",
+      "css": ".ds-news{list-style:none;margin:0;padding:0;max-width:25rem;} .ds-news li{padding:1rem 0 1.05rem;border-bottom:1px solid #36313e;} .ds-news li:last-child{border-bottom:0;} .ds-stamp{margin:0;font:600 .78rem/1.3 'Source Sans 3',system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#c6a2e6;font-variant-numeric:tabular-nums;} .ds-news h3{margin:.35rem 0 0;font:600 1.05rem/1.35 'Source Serif 4 Variable',Georgia,serif;} .ds-news a{color:#ebe7f0;text-decoration:none;transition:color 200ms cubic-bezier(.16,1,.3,1);} .ds-news a:hover{color:#ecdcfa;text-decoration:underline;text-decoration-color:#c6a2e6;} .ds-where{margin:.3rem 0 0;font:400 .9rem/1.45 'Source Serif 4 Variable',Georgia,serif;color:#b3abbe;}"
+    },
+    {
+      "name": "Research Tile",
+      "kind": "card",
+      "refersTo": "research-tile",
+      "description": "Roomy panel for one research project; no rule, no bold words.",
+      "html": "<div style=\"background:#1b1920;padding:24px\"><section class=\"ds-tile\"><h2>Care-Arbeit und die Verantwortungsgemeinschaft</h2><p>In meiner <a href=\"#\">Dissertation</a> habe ich mit der Verantwortungsgemeinschaft einen Vorschlag zur Regelung von Care-Arbeit im Schweizer Zivilrecht entwickelt.</p></section></div>",
+      "css": ".ds-tile{max-width:36rem;background:#24212a;border-radius:6px;box-shadow:0 0 0 1px #36313e;padding:2.25rem 2.5rem 2.5rem;} .ds-tile h2{margin:0 0 1rem;font:600 1.5rem/1.25 'Source Serif 4 Variable',Georgia,serif;letter-spacing:-.015em;color:#f1e9f9;} .ds-tile p{margin:0;font:400 1rem/1.7 'Source Serif 4 Variable',Georgia,serif;color:#b3abbe;} .ds-tile a{color:#ebe7f0;text-decoration-color:rgb(198 162 230/.55);text-underline-offset:.2em;} .ds-tile a:hover{color:#ecdcfa;text-decoration-color:#c6a2e6;}"
+    },
+    {
+      "name": "Record Row",
+      "kind": "card",
+      "refersTo": "record-row",
+      "description": "List-page record with a typed date column; lifts on hover.",
+      "html": "<div style=\"background:#1b1920;padding:24px\"><article class=\"ds-row\"><p class=\"ds-stamp\">23. Nov. 2026</p><div><h3><a href=\"#\">Diskrepanz zwischen Recht und Realität</a></h3><p class=\"ds-where\">Referat · Basel</p></div></article></div>",
+      "css": ".ds-row{display:grid;grid-template-columns:9.5rem 1fr;gap:.35rem 2rem;background:#24212a;border-radius:6px;box-shadow:0 0 0 1px #36313e;padding:1.25rem 1.4rem 1.35rem;transition:transform 260ms cubic-bezier(.16,1,.3,1),box-shadow 260ms cubic-bezier(.16,1,.3,1);} .ds-row:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgb(0 0 0/.3),0 14px 30px rgb(8 4 14/.55);} .ds-stamp{margin:0;padding-top:.25rem;font:600 .78rem/1.3 'Source Sans 3',system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#c6a2e6;font-variant-numeric:tabular-nums;} .ds-row h3{margin:0;font:600 1.15rem/1.35 'Source Serif 4 Variable',Georgia,serif;} .ds-row a{color:#ebe7f0;text-decoration:none;} .ds-where{margin:.3rem 0 0;font:400 .9rem/1.45 'Source Serif 4 Variable',Georgia,serif;color:#b3abbe;}"
+    },
+    {
+      "name": "Masthead Bar",
+      "kind": "nav",
+      "refersTo": "language-chip-active",
+      "description": "Name, menu and language chips on the pressboard; lavender underline on current/hover.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-brand\" href=\"#\">Saskia Thomi</a><nav><a href=\"#\">Aktuelle Forschung</a><a href=\"#\" aria-current=\"page\">Publikationen</a><a href=\"#\">Lebenslauf</a><span class=\"ds-langs\"><a class=\"on\" href=\"#\">DE</a><a href=\"#\">EN</a><a href=\"#\">FR</a></span></nav></header>",
+      "css": ".ds-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.5rem;background:#3d1a5b;font-family:'Source Sans 3',system-ui,sans-serif;} .ds-brand{color:#f3eef8;font-weight:600;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;} .ds-bar nav{display:flex;align-items:center;gap:1.6rem;} .ds-bar nav>a{color:#f3eef8;text-decoration:none;font-size:.95rem;padding:.3rem 0;} .ds-bar nav>a:hover,.ds-bar nav>a[aria-current]{text-decoration:underline;text-decoration-color:#c6a2e6;text-decoration-thickness:2px;text-underline-offset:.35em;} .ds-langs{display:flex;gap:.25rem;padding-left:1.25rem;border-left:1px solid rgb(243 238 248/.25);font:600 .85rem/1 'Source Sans 3',system-ui,sans-serif;letter-spacing:.08em;} .ds-langs a{padding:.45rem .5rem;border-radius:3px;color:#d6c8e3;text-decoration:none;} .ds-langs a.on{background:#f3eef8;color:#3d1a5b;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Card Catalogue Drawer",
+    "overview": "The site is a library drawer pulled open on an aubergine pressboard desk. Purple guide cards stand up out of the drawer as the four research topics. Everything she has written or said sits inside the drawer as a quiet dated record. The drawer itself is dark: a violet-tinged near-black, like a reading room at night, so the purple frame reads as rich colour and the text as calm, warm light. The voice is scholarly rather than corporate: a book serif for everything a person reads, a plain sans for dates and controls.\n\nDensity is moderate and unhurried. The pressboard frames every page (header above, footer below); the dark drawer is the single working surface where all reading happens. Depth is almost nil: panels rest flat with a hairline ring and lift only when pointed at or focused. The home page is kept spare: portrait, name, one-line positioning, Currently, two actions, and a short list of recent items as plain rows. It carries no topic tabs and no boxed cards.\n\nConfirmed rejections: the academicpages sidebar-bio template; the headline over a row of feature cards; a light, white drawer; red rules and highlights; bold highlight words mixed into running text with links; a typewriter face for dates.",
+    "keyCharacteristics": [
+      "Purple as area, not accent: pressboard ground plus four guide-card steps, around a dark violet-grey drawer.",
+      "Source Serif 4 for names, titles and text; Source Sans 3 for dates, labels and interface.",
+      "Lavender is the only accent on the drawer: stamps, link underlines, focus, the nav underline.",
+      "Quiet panels with softly rounded corners and a hairline ring, flat at rest.",
+      "One ruled grid; a typed date column or a stamp line on every dated item."
+    ],
+    "rules": [
+      {
+        "name": "The Purple Owns Areas Rule",
+        "body": "Purple arrives as whole fields: the pressboard, a guide tab, the primary button. On the drawer it appears only as lavender ink and lines, never as tinted panels or gradients.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Accent Rule",
+        "body": "On the dark drawer the only accent is stamp lavender. No red, no second accent colour; emphasis comes from weight, size and the heading tint.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Reads, the Sans Operates Rule",
+        "body": "Everything a visitor reads as language is the serif. Dates, kinds, labels, navigation, buttons and the footer are the sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Highlight Rule",
+        "body": "Running text carries no bold highlight words; `strong` renders at the surrounding weight. Links are the only marked words in a paragraph.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Grid Rule",
+        "body": "Every dated item aligns to a typed date column or a stacked stamp line above its title. New lists reuse the record row or the plain news row, not a new layout.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Lifted Card Rule",
+        "body": "Records rest flat and rise 3px only while pointed at or focused; tabs rise 4px on hover. Research tiles and recent rows never lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the drawer dark (#1b1920) with panels one step lighter (#24212a) and a 1px hairline ring.",
+      "Do set names, titles and running text in Source Serif 4, and dates, labels, navigation and buttons in Source Sans 3.",
+      "Do type dates, kinds and short labels in Source Sans 3 600 uppercase at 0.78rem with 0.09em tracking and tabular numerals, in stamp lavender.",
+      "Do let purple fill whole regions (pressboard, guide tabs, primary button) and use lavender as the only accent on the drawer.",
+      "Do keep the home page spare: no topic tabs, recent items as plain rows, two actions.",
+      "Do keep motion to the eased lift (cubic-bezier(0.16, 1, 0.3, 1), 200 to 260ms) of tabs and records, and remove it under reduced motion."
+    ],
+    "donts": [
+      "Don't use red anywhere: no top rules, highlights, underlines or focus rings.",
+      "Don't put bold highlight words into running text; links are the only marked words.",
+      "Don't bring back a light or white drawer.",
+      "Don't add sub-lines to the topic tabs or make them tall tiles.",
+      "Don't set dates or labels in a typewriter or monospace face.",
+      "Don't lift panels at rest or give them hard or offset shadows; the resting state is the hairline ring.",
+      "Don't place a label above a headline as an eyebrow; stamp lines belong to records and stand alone as short section labels.",
+      "Don't use emoji or glyph icons; icons are the drawn line set.",
+      "Don't return to the sidebar-bio template or a headline over a row of feature cards."
+    ]
+  }
+}

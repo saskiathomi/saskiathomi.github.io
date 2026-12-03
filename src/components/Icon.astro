@@ -1,0 +1,12 @@
+---
+// A small set of drawn icons, one stroke weight. Decorative: always aria-hidden.
+interface Props { name: 'arrow' | 'external' | 'mail' | 'copy' | 'menu'; }
+const { name } = Astro.props;
+---
+<svg class="icon" viewBox="0 0 20 20" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {name === 'arrow' && <path d="M4 10h11M11 6l4 4-4 4" />}
+  {name === 'external' && <><path d="M8 4H4.5v11.5H16V12" /><path d="M11 4h5v5M16 4l-7 7" /></>}
+  {name === 'mail' && <><rect x="3" y="5" width="14" height="10" rx="1" /><path d="m3.5 5.5 6.5 5 6.5-5" /></>}
+  {name === 'copy' && <><rect x="7" y="7" width="9" height="9" rx="1" /><path d="M4 13V4h9" /></>}
+  {name === 'menu' && <path d="M3 6h14M3 10h14M3 14h14" />}
+</svg>

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { path, t, type Lang } from '../i18n';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+---
+<Base lang={lang} route="/404.html" title={t(lang, 'notFound')}>
+  <div class="page">
+    <header class="page-head">
+      <h1 class="page-title">{t(lang, 'notFound')}</h1>
+      <p class="page-note">{t(lang, 'notFoundText')}</p>
+    </header>
+    <a class="btn" href={path(lang, '/')}>{t(lang, 'home')}</a>
+  </div>
+</Base>

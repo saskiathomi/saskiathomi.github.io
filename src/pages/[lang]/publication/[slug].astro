@@ -1,0 +1,10 @@
+---
+import Detail from '../../../views/Detail.astro';
+import { sorted, slugOf } from '../../../lib/content';
+export async function getStaticPaths() {
+  const entries = await sorted('publications');
+  return ['en', 'fr'].flatMap((lang) => entries.map((entry) => ({ params: { lang, slug: slugOf(entry) }, props: { entry } })));
+}
+const lang = Astro.params.lang as 'en' | 'fr';
+---
+<Detail lang={lang} kind="publications" entry={Astro.props.entry} />

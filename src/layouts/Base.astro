@@ -1,0 +1,104 @@
+---
+import '@fontsource-variable/source-serif-4/opsz.css';
+import '@fontsource-variable/source-serif-4/opsz-italic.css';
+import '@fontsource/source-sans-3/400.css';
+import '@fontsource/source-sans-3/600.css';
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import { langs, languageNames, nav, path, t, type Lang } from '../i18n';
+import { site } from '../site';
+import { topicLinks } from '../lib/content';
+
+interface Props {
+  lang: Lang;
+  /** Page path without the language prefix, e.g. "/talks/". Used for the language switcher. */
+  route: string;
+  title?: string;
+  description?: string;
+  /** Which menu entry to mark as current. */
+  current?: string;
+  /** Show the topic tabs under the bar (the home page leaves them out). */
+  tabs?: boolean;
+}
+const { lang, route, title, description, current, tabs: showTabs = true } = Astro.props;
+const fullTitle = title ? `${title} · ${site.name}` : `Dr. ${site.name}`;
+const tabs = await topicLinks(lang);
+const canonical = new URL(path(lang, route), Astro.site);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description ?? t(lang, 'description')} />
+    <link rel="canonical" href={canonical} />
+    {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(path(l, route), Astro.site)} />)}
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#3d1a5b" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description ?? t(lang, 'description')} />
+    <meta property="og:url" content={canonical} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{t(lang, 'skip')}</a>
+    <header class="masthead">
+      <div class="bar">
+        <a class="brand" href={path(lang, '/')}>{site.name}</a>
+        <details class="menu">
+          <summary><Icon name="menu" /> {t(lang, 'menu')}</summary>
+          <nav aria-label={t(lang, 'menu')}>
+            <ul class="nav">
+              {nav.map((item) => (
+                <li>
+                  <a href={path(lang, item.href)} aria-current={current === item.key ? 'page' : undefined}>
+                    {t(lang, item.key)}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <ul class="langs" aria-label={t(lang, 'language')}>
+              {langs.map((l) => (
+                <li>
+                  <a href={path(l, route)} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined} title={languageNames[l]}>
+                    {l.toUpperCase()}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </details>
+      </div>
+      {showTabs && (
+        <nav class="tabs" aria-label={t(lang, 'topics')}>
+          {tabs.map((tab) => (
+            <a class="tab" href={tab.href}>
+              <span class="tab-label">{tab.label}</span>
+            </a>
+          ))}
+        </nav>
+      )}
+    </header>
+    <main id="main" class:list={['drawer', { 'drawer--open': !showTabs }]}>
+      <slot />
+    </main>
+    <footer class="foot">
+      <div class="foot-inner">
+        <p class="foot-name">Dr. utr. iur. {site.name}</p>
+        <ul class="foot-links">
+          <li><a href={`mailto:${site.email}`}><Icon name="mail" /> {site.email}</a></li>
+          <li><a href={site.orcid}>ORCID <Icon name="external" /></a></li>
+          <li><a href={site.unifr}>{t(lang, 'profile')} <Icon name="external" /></a></li>
+        </ul>
+      </div>
+    </footer>
+    <script>
+      // Keep the menu open on wide screens (it is a disclosure only on phones).
+      const menu = document.querySelector<HTMLDetailsElement>('.menu');
+      const wide = window.matchMedia('(min-width: 60em)');
+      const sync = () => { if (menu) menu.open = wide.matches; };
+      sync();
+      wide.addEventListener('change', sync);
+    </script>
+  </body>
+</html>

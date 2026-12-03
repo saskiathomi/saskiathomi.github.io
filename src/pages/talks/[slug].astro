@@ -1,0 +1,8 @@
+---
+import Detail from '../../views/Detail.astro';
+import { sorted, slugOf } from '../../lib/content';
+export async function getStaticPaths() {
+  return (await sorted('talks')).map((entry) => ({ params: { slug: slugOf(entry) }, props: { entry } }));
+}
+---
+<Detail lang="de" kind="talks" entry={Astro.props.entry} />
