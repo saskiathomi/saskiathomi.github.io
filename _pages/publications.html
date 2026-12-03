@@ -1,12 +1,13 @@
 ---
 layout: archive
-title: "Publications"
+title: "Publikationen"
 permalink: /publications/
 author_profile: true
+lang: de
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
+  <div class="wordwrap">Meine Artikel finden Sie auch auf meinem <a href="{{site.author.googlescholar}}">Google Scholar-Profil</a>.</div>
 {% endif %}
 
 {% include base_path %}
@@ -16,7 +17,7 @@ author_profile: true
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
+      {% if post.category != category[0] or post.lang != page.lang %}
         {% continue %}
       {% endif %}
       {% unless title_shown %}
@@ -28,7 +29,9 @@ author_profile: true
   {% endfor %}
 {% else %}
   {% for post in site.publications reversed %}
-    {% include archive-single.html %}
+    {% if post.lang == page.lang %}
+      {% include archive-single.html %}
+    {% endif %}
   {% endfor %}
 {% endif %}
 

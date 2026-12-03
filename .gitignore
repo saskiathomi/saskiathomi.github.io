@@ -11,3 +11,30 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+
+# Jekyll caches and build metadata
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler / Ruby
+.bundle/
+vendor/
+
+# Python / Jupyter (markdown_generator, talkmap)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local environment and secrets
+.env
+.claude/settings.local.json

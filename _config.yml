@@ -27,7 +27,7 @@ author:
   avatar           : "profile.png"
   name             : "Saskia Thomi"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Juristin mit Forschungsschwerpunkten im Familienrecht, Religionsrecht und Gleichstellungsfragen. Dissertation zur Regelung von Care-Arbeit im Schweizer Zivilrecht."
   location         : "Fribourg, Switzerland"
   employer         : "University of Fribourg"
   uri              : # URL
@@ -79,10 +79,12 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  dissertation:
+    title: 'Dissertation'
   books:
-    title: 'Books'
+    title: 'Book Chapters'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
   conferences:
     title: 'Conference Papers'
 
