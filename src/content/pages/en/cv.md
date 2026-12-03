@@ -15,7 +15,7 @@ title: "CV"
 * Since March 2026: Postdoctoral Researcher
   * Institute of Family Research and Counselling, University of Fribourg
   * Responsibilities: teaching and research in family law, inheritance law and equality issues; habilitation project on the testamentary capacity of persons with disabilities
-  * Supervisor: Prof. Dr. Alexandra Jungo
+  * Supervisor: Prof. Dr. Dominik Schöbi
 
 * Since January 2026: CUREDI Partner
   * Department of Law & Anthropology, Max Planck Institute for Social Anthropology, Halle (Saale)

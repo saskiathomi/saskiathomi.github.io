@@ -15,7 +15,7 @@ title: "Lebenslauf"
 * seit März 2026: Postdoktorandin
   * Institut für Familienforschung und -beratung, Universität Freiburg i.Ü.
   * Arbeitsaufgaben: Lehre und Forschung im Familienrecht, Erbrecht und zu Gleichstellungsfragen; Habilitationsprojekt zur Testierfähigkeit von Menschen mit Behinderungen
-  * Vorgesetzte: Prof. Dr. Alexandra Jungo
+  * Vorgesetzter: Prof. Dr. Dominik Schöbi
 
 * seit Januar 2026: CUREDI-Partnerin
   * Abteilung «Law & Anthropology», Max-Planck-Institut für ethnologische Forschung, Halle (Saale)
@@ -58,7 +58,7 @@ title: "Lebenslauf"
 * 2024–2025: Schweizerischer Nationalfonds (SNF): Förderung der Open-Access-Publikation der Dissertation «Die Verantwortungsgemeinschaft»
 
 ## Expertentätigkeit
-* seit Juni 2026: Expertin (Expert Contributor) für das Projekt «Women, Business and the Law» der Weltbank-Gruppe
+* seit Juni 2026: Expertin (Expert Contributor) für das Projekt «Women, Business and the Law» der World Bank Group
 * seit März 2024: Rechtsberaterin beim Mieterinnen- und Mieterverband Deutschfreiburg (rechtliche Analyse und Erstberatung in Mietrechtsfragen)
 
 ## Sprachen

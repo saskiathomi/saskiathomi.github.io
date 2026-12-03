@@ -15,10 +15,10 @@ title: "CV"
 * Depuis mars 2026 : Postdoctorante
   * Institut pour la recherche et le conseil dans le domaine de la famille, Université de Fribourg
   * Tâches : enseignement et recherche en droit de la famille, droit des successions et questions d’égalité ; projet d’habilitation sur la capacité de tester des personnes en situation de handicap
-  * Supérieure : Prof. Dr Alexandra Jungo
+  * Supérieur : Prof. Dr Dominik Schöbi
 
 * Depuis janvier 2026 : Partenaire CUREDI
-  * Département « Law & Anthropology », Institut Max Planck d’anthropologie sociale, Halle (Saale)
+  * Département « Law & Anthropology », Max Planck Institute for Social Anthropology, Halle (Saale)
   * Tâches : résumé et commentaire de la jurisprudence suisse relative à la diversité culturelle et religieuse pour la [base de données CUREDI](https://www.curedi-law.de/)
 
 * Depuis novembre 2024 : Collaboratrice indépendante
@@ -40,7 +40,7 @@ title: "CV"
 
 * Juin 2020 – mars 2023 : Assistante diplômée
   * Chaire d’histoire du droit et de droit canonique, Université de Fribourg
-  * Tâches : soutien aux activités d’enseignement de la chaire, relecture de contributions scientifiques (également en anglais), organisation autonome et co-organisation de colloques scientifiques et de formations continues, conférences (en allemand et en anglais), co-gestion du site web de la chaire et de l’Institut, participation, en tant que représentante de l’Institut, au commentaire de décisions judiciaires du projet CuReDi de l’Institut Max Planck d’anthropologie sociale à Halle (Allemagne), participation aux activités de la Faculté et de l’Institut en tant que représentante du corps intermédiaire
+  * Tâches : soutien aux activités d’enseignement de la chaire, relecture de contributions scientifiques (également en anglais), organisation autonome et co-organisation de colloques scientifiques et de formations continues, conférences (en allemand et en anglais), co-gestion du site web de la chaire et de l’Institut, participation, en tant que représentante de l’Institut, au commentaire de décisions judiciaires du projet CuReDi du Max Planck Institute for Social Anthropology à Halle (Allemagne), participation aux activités de la Faculté et de l’Institut en tant que représentante du corps intermédiaire
   * Supérieur : Prof. Dr René Pahud de Mortanges
 
 * Octobre 2019 – janvier 2020 : Sous-assistante
@@ -58,7 +58,7 @@ title: "CV"
 * 2024–2025 : Fonds national suisse (FNS) : publication en libre accès de la thèse « Die Verantwortungsgemeinschaft »
 
 ## Activités d’expertise
-* Depuis juin 2026 : Experte (expert contributor) pour le projet « Women, Business and the Law » du Groupe de la Banque mondiale
+* Depuis juin 2026 : Experte (expert contributor) pour le projet « Women, Business and the Law » du World Bank Group
 * Depuis mars 2024 : Conseillère juridique auprès de l’Association des locataires Deutschfreiburg (Mieterinnen- und Mieterverband Deutschfreiburg) : analyse juridique et premier conseil en droit du bail
 
 ## Langues

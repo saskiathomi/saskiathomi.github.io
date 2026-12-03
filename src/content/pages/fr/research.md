@@ -20,8 +20,8 @@ Je suis l’évolution de la jurisprudence et de la doctrine en droit de la fami
 
 ## Droit des religions et CUREDI
 
-Depuis 2026, je suis partenaire du [projet CUREDI](https://www.curedi-law.de/) (Cultural and Religious Diversity under State Law across the World) de l’Institut Max Planck d’anthropologie sociale à Halle (Saale). Pour la base de données CUREDI, je résume et commente des décisions de tribunaux suisses relatives à la diversité culturelle et religieuse. En tant que collaboratrice indépendante de l’Institut de droit des religions de l’Université de Fribourg, je mène également des recherches sur les droits et obligations des communautés religieuses.
+Depuis 2026, je suis partenaire du [projet CUREDI](https://www.curedi-law.de/) (Cultural and Religious Diversity under State Law across the World) du Max Planck Institute for Social Anthropology à Halle (Saale). Pour la base de données CUREDI, je résume et commente des décisions de tribunaux suisses relatives à la diversité culturelle et religieuse. En tant que collaboratrice indépendante de l’Institut de droit des religions de l’Université de Fribourg, je mène également des recherches sur les droits et obligations des communautés religieuses.
 
-## Women, Business and the Law (Banque mondiale)
+## Women, Business and the Law (World Bank)
 
-Depuis 2026, je contribue en tant qu’experte au projet **« Women, Business and the Law »** du Groupe de la Banque mondiale, qui recense dans le monde entier le cadre juridique de l’égalité économique des femmes.
+Depuis 2026, je contribue en tant qu’experte au projet **« Women, Business and the Law »** du World Bank Group, qui recense dans le monde entier le cadre juridique de l’égalité économique des femmes.

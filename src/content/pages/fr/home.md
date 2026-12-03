@@ -4,8 +4,8 @@ tagline: "Droit de la famille, des successions et des religions – avec un rega
 currently:
   - "Postdoctorante, Institut pour la recherche et le conseil dans le domaine de la famille, Université de Fribourg"
   - "Habilitation sur la capacité de tester des personnes en situation de handicap"
-  - "Experte pour « Women, Business and the Law » du Groupe de la Banque mondiale"
-  - "Partenaire du projet CUREDI, Institut Max Planck d’anthropologie sociale"
+  - "Experte pour « Women, Business and the Law » du World Bank Group"
+  - "Partenaire du projet CUREDI, Max Planck Institute for Social Anthropology"
 ---
 
 Je suis postdoctorante à l’Institut pour la recherche et le conseil dans le domaine de la famille de l’Université de Fribourg. Je suis passionnée par la recherche sur le droit de la famille, le droit des successions, le droit des religions et les questions d’égalité.
@@ -18,9 +18,9 @@ Une autre de mes priorités est la reconnaissance et la promotion de **formes de
 
 Dans mes recherches, j’accorde une attention particulière aux **minorités.** Je m’intéresse aux groupes qui sont laissés de côté ou négligés dans le système juridique actuel et je m’engage à faire valoir leurs droits.
 
-Depuis mes études, je suis avec grand intérêt les développements du **droit des religions.** Outre mes rôles de collaboratrice indépendante de l’Institut de droit des religions et de partenaire du [projet CUREDI](https://www.curedi-law.de/) de l’Institut Max Planck d’anthropologie sociale, je m’intéresse particulièrement aux droits et obligations des communautés religieuses reconnues de droit public. En outre, je possède des connaissances en droit interne des religions.
+Depuis mes études, je suis avec grand intérêt les développements du **droit des religions.** Outre mes rôles de collaboratrice indépendante de l’Institut de droit des religions et de partenaire du [projet CUREDI](https://www.curedi-law.de/) du Max Planck Institute for Social Anthropology, je m’intéresse particulièrement aux droits et obligations des communautés religieuses reconnues de droit public. En outre, je possède des connaissances en droit interne des religions.
 
-Je contribue en tant qu’experte au projet « Women, Business and the Law » du Groupe de la Banque mondiale.
+Je contribue en tant qu’experte au projet « Women, Business and the Law » du World Bank Group.
 
 Outre mes compétences juridiques, je suis titulaire d’un Diploma of Advanced Studies (DAS) en enseignement supérieur et technologie de l’éducation.
 

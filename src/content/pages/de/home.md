@@ -4,7 +4,7 @@ tagline: "Familien-, Erb- und Religionsrecht – mit Blick auf Menschen, die das
 currently:
   - "Postdoktorandin, Institut für Familienforschung und -beratung, Universität Freiburg i.Ü."
   - "Habilitation zur Testierfähigkeit von Menschen mit Behinderungen"
-  - "Expertin für «Women, Business and the Law» der Weltbank-Gruppe"
+  - "Expertin für «Women, Business and the Law» der World Bank Group"
   - "Partnerin des CUREDI-Projekts, Max-Planck-Institut für ethnologische Forschung"
 ---
 
@@ -20,7 +20,7 @@ In meiner Forschung liegt ein besonderes Augenmerk auf **Minderheiten.** Ich int
 
 Die Entwicklungen im **Religionsrecht** verfolge ich seit meinem Studium mit grossem Interesse. Neben meinen Rollen als freie Mitarbeiterin des Instituts für Religionsrecht und als Partnerin des [CUREDI-Projekts](https://www.curedi-law.de/) am Max-Planck-Institut für ethnologische Forschung interessiere ich mich insbesondere für die Rechte und Pflichten von öffentlich-rechtlich anerkannten Religionsgemeinschaften. Darüber hinaus besitze ich Kenntnisse im internen Religionsrecht.
 
-Als Expertin wirke ich am Projekt «Women, Business and the Law» der Weltbank-Gruppe mit.
+Als Expertin wirke ich am Projekt «Women, Business and the Law» der World Bank Group mit.
 
 Neben meinem rechtlichen Fachwissen verfüge ich über ein Diploma of Advanced Studies in Hochschuldidaktik und Educational Technology.
 

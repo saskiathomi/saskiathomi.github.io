@@ -22,6 +22,6 @@ Ich verfolge die Entwicklungen in Rechtsprechung und Lehre im Familienrecht, etw
 
 Seit 2026 bin ich Partnerin des Projekts [CUREDI](https://www.curedi-law.de/) (Cultural and Religious Diversity under State Law across the World) am Max-Planck-Institut für ethnologische Forschung in Halle (Saale). Für die CUREDI-Datenbank fasse ich Entscheide schweizerischer Gerichte zu kultureller und religiöser Diversität zusammen und kommentiere sie. Als freie Mitarbeiterin des Instituts für Religionsrecht der Universität Freiburg i.Ü. forsche ich zudem zu den Rechten und Pflichten von Religionsgemeinschaften.
 
-## Women, Business and the Law (Weltbank)
+## Women, Business and the Law (World Bank)
 
-Seit 2026 wirke ich als Expertin am Projekt **«Women, Business and the Law»** der Weltbank-Gruppe mit, das weltweit die rechtlichen Rahmenbedingungen für die wirtschaftliche Gleichstellung von Frauen erfasst.
+Seit 2026 wirke ich als Expertin am Projekt **«Women, Business and the Law»** der World Bank Group mit, das weltweit die rechtlichen Rahmenbedingungen für die wirtschaftliche Gleichstellung von Frauen erfasst.
