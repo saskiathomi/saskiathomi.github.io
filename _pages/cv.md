@@ -1,7 +1,8 @@
 ---
 layout: archive
-title: "CV"
+title: "Lebenslauf"
 permalink: /cv/
+lang: de
 author_profile: true
 redirect_from:
   - /resume
@@ -72,19 +73,19 @@ Sprachen
 * Gujarati
 * Hindi
 
-Publications
+Publikationen
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Talks
+Referate
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
   
-Teaching
+Lehre
 ======
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}

@@ -1,9 +1,9 @@
 ---
 layout: archive
 title: "Publikationen"
+title_key: publications
 permalink: /publications/
 author_profile: true
-lang: de
 ---
 
 {% if site.author.googlescholar %}
@@ -17,11 +17,11 @@ lang: de
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] or post.lang != page.lang %}
+      {% if post.category != category[0] %}
         {% continue %}
       {% endif %}
       {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
+        <h2>{{ category[1].title[site.active_lang] | default: category[1].title }}</h2><hr />
         {% assign title_shown = true %}
       {% endunless %}
       {% include archive-single.html %}
@@ -29,9 +29,7 @@ lang: de
   {% endfor %}
 {% else %}
   {% for post in site.publications reversed %}
-    {% if post.lang == page.lang %}
-      {% include archive-single.html %}
-    {% endif %}
+    {% include archive-single.html %}
   {% endfor %}
 {% endif %}
 

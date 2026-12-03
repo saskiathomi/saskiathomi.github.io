@@ -14,7 +14,7 @@ exclude_from_localization: ["javascript", "images", "css", "scripts", "favicon.i
 title                    : "Saskia Thomi"
 title_separator          : "-"
 name                     : &name "Saskia Thomi"
-description              : &description "personal description"
+description              : &description "Juristin mit Forschungsschwerpunkten im Familienrecht, Erbrecht, Religionsrecht und Gleichstellungsfragen."
 url                      : https://saskiathomi.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "saskiathomi/saskiathomi.github.io"
@@ -24,10 +24,10 @@ repository               : "saskiathomi/saskiathomi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Saskia Thomi"
   pronouns         : # example: "she/her"  
-  bio              : "Juristin mit Forschungsschwerpunkten im Familienrecht, Religionsrecht und Gleichstellungsfragen. Dissertation zur Regelung von Care-Arbeit im Schweizer Zivilrecht."
+  bio              : "Juristin mit Forschungsschwerpunkten im Familienrecht, Erbrecht, Religionsrecht und Gleichstellungsfragen. Dissertation zur Regelung von Care-Arbeit im Schweizer Zivilrecht."
   location         : "Fribourg, Switzerland"
   employer         : "University of Fribourg"
   uri              : # URL
@@ -80,13 +80,13 @@ author:
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   dissertation:
-    title: 'Dissertation'
+    title: { de: "Dissertation", en: "Dissertation", fr: "Thèse" }
   books:
-    title: 'Book Chapters'
+    title: { de: "Buchbeiträge", en: "Book Chapters", fr: "Contributions à des ouvrages" }
   manuscripts:
-    title: 'Journal Articles'
+    title: { de: "Zeitschriftenartikel", en: "Journal Articles", fr: "Articles de revue" }
   conferences:
-    title: 'Conference Papers'
+    title: { de: "Konferenzbeiträge", en: "Conference Papers", fr: "Actes de conférences" }
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -94,7 +94,6 @@ breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
@@ -160,8 +159,8 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  - "Saskia Thomi.jpg"
   - ".sublime-project"
   - ".sublime-workspace"
   - .asset-cache
@@ -184,8 +183,14 @@ exclude:
   - log
   - node_modules
   - package.json*
+  - package-lock.json
   - Rakefile
   - README
+  - README.md
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - _config_docker.yml
+  - markdown_generator
   - tmp
   - vendor
 keep_files:
@@ -292,6 +297,10 @@ defaults:
 sass:
   sass_dir: _sass
   style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  sourcemap: never
+  quiet_deps: true
+  # The theme's SCSS still uses older Sass syntax
+  silence_deprecations: [import, global-builtin, color-functions, slash-div, if-function]
 
 
 # Outputting
@@ -304,8 +313,6 @@ timezone: Etc/UTC # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 # Plugins
 plugins:
   - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-redirect-from
   - jekyll-polyglot
@@ -314,8 +321,6 @@ plugins:
 # Mimic GitHub Pages with --safe
 whitelist:
   - jekyll-feed
-  - jekyll-gist
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-redirect-from
   - jemoji
