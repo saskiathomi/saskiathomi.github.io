@@ -12,7 +12,8 @@ redirect_from:
 
 Ausbildung
 ======
-* Doktorat, Universität Freiburg i.Ü. mit dem Prädikat summa cum laude (2024)
+* Anwaltspatent des Kantons Freiburg (2025)
+* Doktorat (Dr. utr. iur.), Universität Freiburg i.Ü. mit dem Prädikat summa cum laude (2024); Dissertation «Die Verantwortungsgemeinschaft – Vorschlag zur Regelung von Care-Arbeit im Schweizer Zivilrecht», betreut von Prof. Dr. Alexandra Jungo
 * Diploma of Advanced Studies (DAS) in Hochschuldidaktik und Educational Technology (2022)
 * Master of Law, Universität Freiburg i.Ü. mit den Zusätzen Religionsrecht und Bilingue Plus (Deutsch, Französisch, 2020)
 * Bachelor of Law, Universität Freiburg i.Ü. mit den Zusätzen Religionsrecht, Europarecht und Bilingue Plus (Deutsch, Französisch) und Zusatzkurs «Philosophie für Nichtphilosophen» (2018)
@@ -21,28 +22,27 @@ Ausbildung
 
 Arbeitserfahrung
 ======
-* seit November 2024: Oberassistentin
+* seit März 2026: Postdoktorandin
   * Institut für Familienforschung und -beratung, Universität Freiburg i.Ü.
-  * Arbeitsaufgaben: Lehre und Forschung im Bereich des Zivilrechts
+  * Arbeitsaufgaben: Lehre und Forschung im Familienrecht, Erbrecht und zu Gleichstellungsfragen; Habilitationsprojekt zur Testierfähigkeit von Menschen mit Behinderungen
   * Vorgesetzte: Prof. Dr. Alexandra Jungo
 
-* seit November 2024: Wissenschaftliche Mitarbeiterin
-  * Lehrstuhl für Privatrecht I, Universität Freiburg i.Ü.
-  * Arbeitsaufgaben: Lehre und Forschung im Bereich des Zivilrechts
-  * Vorgesetzte: Prof. Dr. Alexandra Jungo
+* seit Januar 2026: CUREDI-Partnerin
+  * Abteilung «Law & Anthropology», Max-Planck-Institut für ethnologische Forschung, Halle (Saale)
+  * Arbeitsaufgaben: Zusammenfassung und Kommentierung der schweizerischen Rechtsprechung zu kultureller und religiöser Diversität für die [CUREDI-Datenbank](https://www.curedi-law.de/)
 
 * seit November 2024: Freie Mitarbeiterin
   * Institut für Religionsrecht, Universität Freiburg i.Ü.
   * Arbeitsaufgaben: Forschung und Projekte im Bereich des Religionsrechts
 
-* seit März 2024: Rechtsberaterin
-  * Mieterinnen- und Mieterverband Deutschfreiburg
-  * Arbeitsaufgaben: Rechtliche Analyse und Erstberatung in Mietrechtsfragen
+* November 2024 - Februar 2026: Postdoktorandin
+  * Lehrstuhl für Privatrecht I, Universität Freiburg i.Ü.
+  * Arbeitsaufgaben: Lehre und Forschung im Familienrecht, Erbrecht und zu Gleichstellungsfragen
+  * Vorgesetzte: Prof. Dr. Alexandra Jungo
 
 * Oktober 2023 - September 2024: Anwaltspraktikantin
-  * Gruber & Bühler Rechtsanwälte (Freiburg i.Ü.)
-  * Arbeitsaufgaben: Beratung von Klient:innen, Rechtsabklärungen, Redaktion von Rechtsschriften, selbständige Vertretung vor Gericht
-  * Vorgesetzter: Rechtsanwalt Patrik Gruber
+  * Anwaltskanzlei in Freiburg i.Ü.
+  * Arbeitsaufgaben: Beratung von Klient:innen, Rechtsabklärungen, Redaktion von Rechtsschriften, selbständige Vertretung vor Gericht, mit Schwerpunkt im Familien-, Miet- und Haftpflichtrecht
 
 * April - September 2023: Gerichtspraktikantin
   * Bezirksgericht Sense, Tafers
@@ -62,6 +62,16 @@ Arbeitserfahrung
   * Rechtsdienst der Reformierten Kirchen Bern-Jura-Solothurn
   * Arbeitsaufgaben: Aktualisierung der Rubrik FAQ für häufig gestellte Rechtsfragen, Rechtsabklärungen
   * Vorgesetzter: Dr. Christian Tappenbeck
+
+Drittmittel
+======
+* Successio: Projekt «Digitaler Nachlass in der Schweiz und in der Türkei» (2026)
+* Schweizerischer Nationalfonds (SNF): Förderung der Open-Access-Publikation der Dissertation «Die Verantwortungsgemeinschaft» (2024–2025)
+
+Expertentätigkeit
+======
+* seit Juni 2026: Expertin (Expert Contributor) für das Projekt «Women, Business and the Law» der Weltbank-Gruppe
+* seit März 2024: Rechtsberaterin beim Mieterinnen- und Mieterverband Deutschfreiburg (rechtliche Analyse und Erstberatung in Mietrechtsfragen)
 
 Sprachen
 ======
@@ -89,4 +99,10 @@ Lehre
 ======
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
+  {% endfor %}</ul>
+
+Medien
+======
+  <ul>{% for post in site.media reversed %}
+    {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>

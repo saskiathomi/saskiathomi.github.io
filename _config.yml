@@ -14,7 +14,7 @@ exclude_from_localization: ["javascript", "images", "css", "scripts", "favicon.i
 title                    : "Saskia Thomi"
 title_separator          : "-"
 name                     : &name "Saskia Thomi"
-description              : &description "Juristin mit Forschungsschwerpunkten im Familienrecht, Erbrecht, Religionsrecht und Gleichstellungsfragen."
+description              : &description "Postdoktorandin an der Universität Freiburg i.Ü. mit Forschungsschwerpunkten im Familienrecht, Erbrecht, Religionsrecht, Care-Arbeit und Gleichstellungsfragen."
 url                      : https://saskiathomi.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "saskiathomi/saskiathomi.github.io"
@@ -27,7 +27,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Saskia Thomi"
   pronouns         : # example: "she/her"  
-  bio              : "Juristin mit Forschungsschwerpunkten im Familienrecht, Erbrecht, Religionsrecht und Gleichstellungsfragen. Dissertation zur Regelung von Care-Arbeit im Schweizer Zivilrecht."
+  bio              : "Postdoktorandin am Institut für Familienforschung und -beratung. Forschung zu Familienrecht, Erbrecht, Religionsrecht, Care-Arbeit und Gleichstellungsfragen."
   location         : "Fribourg, Switzerland"
   employer         : "University of Fribourg"
   employer_url     : "https://www.unifr.ch/directory/en/people/113526/e9cc2"
@@ -229,10 +229,10 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
+  talks:
     output: true
     permalink: /:collection/:path/
-  talks:
+  media:
     output: true
     permalink: /:collection/:path/
 
@@ -275,21 +275,20 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
   # _talks
   - scope:
       path: ""
       type: talks
     values:
       layout: talk
+      author_profile: true
+      share: true
+  # _media
+  - scope:
+      path: ""
+      type: media
+    values:
+      layout: single
       author_profile: true
       share: true
 

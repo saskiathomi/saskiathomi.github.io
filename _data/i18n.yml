@@ -1,6 +1,8 @@
 # Translated labels for the header menu and page titles.
 # Looked up as site.data.i18n[key][site.active_lang].
+research:     { de: "Aktuelle Forschung", en: "Current Research", fr: "Recherche actuelle" }
 publications: { de: "Publikationen", en: "Publications", fr: "Publications" }
 talks:        { de: "Referate",      en: "Talks",        fr: "Conférences" }
 teaching:     { de: "Lehre",         en: "Teaching",     fr: "Enseignement" }
+media:        { de: "Medien",        en: "Media",        fr: "Médias" }
 cv:           { de: "Lebenslauf",    en: "CV",           fr: "CV" }

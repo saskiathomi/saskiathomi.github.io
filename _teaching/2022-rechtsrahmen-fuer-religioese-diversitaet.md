@@ -3,8 +3,8 @@ title: "Rechtsrahmen für religiöse Diversität in der Schule"
 collection: teaching
 type: "Weiterbildung"
 permalink: /teaching/2022-rechtsrahmen-fuer-religioese-diversitaet
-venue: "Religiöse Erziehung, Kopftuch, Zwangsheirat in der Schweiz"
-date: 2022-01-02
+venue: "Weiterbildung «Religiöse Erziehung, Kopftuch, Zwangsheirat in der Schweiz», Universität Freiburg i.Ü."
+date: 2022-09-01
 location: "Freiburg, Schweiz"
 ---
 

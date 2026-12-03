@@ -3,12 +3,14 @@ title: "Familie im interdisziplinären Fokus"
 collection: teaching
 type: "Masterkurs"
 permalink: /teaching/2024-familie-im-interdisziplinaeren-fokus
-venue: "Universität Freiburg i.Ü."
+redirect_from:
+  - /teaching/2025-familie-im-interdisziplinaeren-fokus
+venue: "Universität Freiburg i.Ü. (jährlich seit 2024)"
 date: 2024-01-01
 location: "Freiburg, Schweiz"
 ---
 
-Der Masterkurs thematisiert die Familie aus interdiszipinärer Sichtweise, wobei ich den juristischen Teil unterrichtet habe. Drei grosse Themenblöcke rund um die Familie werden mit Hilfe verschiedener Disziplinen untersucht.
+Der Masterkurs thematisiert die Familie aus interdisziplinärer Sichtweise. Seit 2024 unterrichte ich jährlich den juristischen Teil des Kurses. Drei grosse Themenblöcke rund um die Familie werden mit Hilfe verschiedener Disziplinen untersucht.
 
 1. **Entstehung der Familie aus psychologischer und rechtlicher Sicht** - klassische Kernfamilie, Patchworkfamilie, gleichgeschlechtliche Elternschaft, Fortpflanzungsmedizin
 
