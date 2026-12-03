@@ -1,12 +1,17 @@
 <div class="lang-dropdown">
   <button class="lang-dropbtn">{{ site.active_lang | upcase }} ▾</button>
   <div class="lang-dropdown-content">
+    {% comment %}
+      static_href stops polyglot from rewriting these links to the current
+      language (e.g. /cv/ -> /fr/cv/ on French pages), which made the default
+      language unreachable from other languages.
+    {% endcomment %}
     {% for lang in site.languages %}
       {% if lang != site.active_lang %}
         {% if lang == site.default_lang %}
-          <a href="{{ site.baseurl }}{{ page.url }}">{{ lang | upcase }}</a>
+          <a {% static_href %}href="{{ site.baseurl }}{{ page.url }}"{% endstatic_href %}>{{ lang | upcase }}</a>
         {% else %}
-          <a href="{{ site.baseurl }}/{{ lang }}{{ page.url }}">{{ lang | upcase }}</a>
+          <a {% static_href %}href="{{ site.baseurl }}/{{ lang }}{{ page.url }}"{% endstatic_href %}>{{ lang | upcase }}</a>
         {% endif %}
       {% endif %}
     {% endfor %}
