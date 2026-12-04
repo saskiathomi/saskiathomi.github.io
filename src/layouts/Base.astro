@@ -7,7 +7,6 @@ import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import { langs, languageNames, nav, path, t, type Lang } from '../i18n';
 import { site } from '../site';
-import { topicLinks } from '../lib/content';
 
 interface Props {
   lang: Lang;
@@ -17,12 +16,9 @@ interface Props {
   description?: string;
   /** Which menu entry to mark as current. */
   current?: string;
-  /** Show the topic tabs under the bar (the home page leaves them out). */
-  tabs?: boolean;
 }
-const { lang, route, title, description, current, tabs: showTabs = true } = Astro.props;
+const { lang, route, title, description, current } = Astro.props;
 const fullTitle = title ? `${title} · ${site.name}` : `Dr. ${site.name}`;
-const tabs = await topicLinks(lang);
 const canonical = new URL(path(lang, route), Astro.site);
 ---
 <!doctype html>
@@ -35,7 +31,7 @@ const canonical = new URL(path(lang, route), Astro.site);
     <link rel="canonical" href={canonical} />
     {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(path(l, route), Astro.site)} />)}
     <link rel="icon" href="/favicon.ico" />
-    <meta name="theme-color" content="#3d1a5b" />
+    <meta name="theme-color" content="#1b1920" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description ?? t(lang, 'description')} />
     <meta property="og:url" content={canonical} />
@@ -44,7 +40,7 @@ const canonical = new URL(path(lang, route), Astro.site);
     <a class="skip" href="#main">{t(lang, 'skip')}</a>
     <header class="masthead">
       <div class="bar">
-        <a class="brand" href={path(lang, '/')}>{site.name}</a>
+        <a class="brand" href={path(lang, '/')}>Dr. {site.name}</a>
         <details class="menu">
           <summary><Icon name="menu" /> {t(lang, 'menu')}</summary>
           <nav aria-label={t(lang, 'menu')}>
@@ -69,17 +65,8 @@ const canonical = new URL(path(lang, route), Astro.site);
           </nav>
         </details>
       </div>
-      {showTabs && (
-        <nav class="tabs" aria-label={t(lang, 'topics')}>
-          {tabs.map((tab) => (
-            <a class="tab" href={tab.href}>
-              <span class="tab-label">{tab.label}</span>
-            </a>
-          ))}
-        </nav>
-      )}
     </header>
-    <main id="main" class:list={['drawer', { 'drawer--open': !showTabs }]}>
+    <main id="main" class="main">
       <slot />
     </main>
     <footer class="foot">

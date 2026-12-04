@@ -36,7 +36,8 @@ GitHub Actions log names the file and the field.
 ### Other things you may want to change
 
 - **Photo:** replace `src/assets/portrait.jpg` (portrait format works best).
-- **Email, ORCID, university profile, the four topic tabs:** `src/site.ts`.
+- **Email, ORCID, university profile, the four research topics (the links at the top of the research page):** `src/site.ts`.
+- **Contact form:** messages from the "Contact for talks & media" form (`/contact/`) are forwarded by the free service FormSubmit to the email in `src/site.ts` (`form`). The very first message triggers an activation email from FormSubmit to that address; click its link once, and from then on messages arrive like ordinary email. To change the receiving address, change `form` (and activate again).
 - **Menu labels and other short interface words (DE/EN/FR):** `src/i18n.ts`.
 - **Colours and typography:** `src/styles/global.css`.
 

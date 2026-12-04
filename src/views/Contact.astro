@@ -1,0 +1,119 @@
+---
+// The contact form. It posts to FormSubmit (site.form), which forwards the message by email, so no mail client opens.
+// With JavaScript the form is sent in the background and the confirmation replaces it in place; without it, FormSubmit
+// redirects back here to #sent, which shows the same confirmation.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { path, t, type Lang } from '../i18n';
+import { site } from '../site';
+
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const back = new URL(path(lang, '/contact/#sent'), Astro.site).href;
+const topics = ['talk', 'media', 'collab', 'other'] as const;
+---
+<Base lang={lang} route="/contact/" title={t(lang, 'contactTitle')} current="contact">
+  <div class="page">
+    <header class="page-head">
+      <h1 class="page-title">{t(lang, 'contactTitle')}</h1>
+      <p class="page-lead">{t(lang, 'contactIntro')}</p>
+    </header>
+    <div class="rail-grid">
+      <div class="contact-body">
+        <form class="contact-form" action={site.form} method="POST" data-endpoint={site.form.replace('formsubmit.co/', 'formsubmit.co/ajax/')}>
+          <input type="hidden" name="_subject" value={t('de', 'f_subject')} />
+          <input type="hidden" name="_next" value={back} />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="Sprache" value={lang.toUpperCase()} />
+          <p class="field-trap" aria-hidden="true">
+            <label>Website <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
+          </p>
+
+          <div class="field-row">
+            <p class="field">
+              <label for="f-name">{t(lang, 'f_name')}</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="200" />
+            </p>
+            <p class="field">
+              <label for="f-email">{t(lang, 'f_email')}</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200" />
+            </p>
+          </div>
+          <p class="field">
+            <label for="f-org">{t(lang, 'f_org')}</label>
+            <input id="f-org" name="institution" type="text" autocomplete="organization" maxlength="200" />
+          </p>
+          <fieldset class="field topic-choice">
+            <legend>{t(lang, 'f_topic')}</legend>
+            <div class="choices">
+              {topics.map((k, i) => (
+                <label class="choice">
+                  <input type="radio" name="topic" value={t('de', `f_topic_${k}`)} checked={i === 0} />
+                  <span>{t(lang, `f_topic_${k}`)}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <p class="field">
+            <label for="f-message">{t(lang, 'f_message')}</label>
+            <textarea id="f-message" name="message" rows="7" required maxlength="5000"></textarea>
+          </p>
+
+          <p class="form-error" role="alert" hidden>
+            {t(lang, 'f_error')} <a href={`mailto:${site.email}`}>{site.email}</a>.
+          </p>
+          <div class="form-actions">
+            <button class="btn" type="submit" data-sending={t(lang, 'f_sending')}>
+              <Icon name="send" /> <span>{t(lang, 'f_send')}</span>
+            </button>
+          </div>
+        </form>
+
+        <div id="sent" class="form-sent" tabindex="-1" role="status">
+          <h2 class="section-title">{t(lang, 'f_sent_title')}</h2>
+          <p>{t(lang, 'f_sent_text')}</p>
+          <a class="back" href={path(lang, '/')}><Icon name="arrow" /> {t(lang, 'back_home')}</a>
+        </div>
+      </div>
+      <aside class="rail contact-direct">
+        <p class="stamp">{t(lang, 'f_direct')}</p>
+        <a href={`mailto:${site.email}`}><Icon name="mail" /> {site.email}</a>
+      </aside>
+    </div>
+  </div>
+</Base>
+
+<script>
+  // Send in the background; on success swap the form for the confirmation, on failure show the error and keep the input.
+  const form = document.querySelector<HTMLFormElement>('.contact-form');
+  const done = document.getElementById('sent');
+  if (form && done) {
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    const label = button.querySelector('span')!;
+    const idle = label.textContent;
+    const error = form.querySelector<HTMLElement>('.form-error')!;
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      error.hidden = true;
+      button.disabled = true;
+      label.textContent = button.dataset.sending ?? idle;
+      try {
+        const res = await fetch(form.dataset.endpoint!, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || String(data.success) === 'false') throw new Error(data.message);
+        form.hidden = true;
+        done.classList.add('is-shown');
+        done.focus();
+      } catch {
+        error.hidden = false;
+        button.disabled = false;
+        label.textContent = idle;
+      }
+    });
+  }
+</script>

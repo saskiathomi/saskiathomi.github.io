@@ -16,7 +16,7 @@ const url = d.paperurl ?? d.link;
 ---
 <Base lang={lang} route={`${detailBase[kind]}${slugOf(entry)}/`} title={d.title} description={d.excerpt} current={kind}>
   <div class="page">
-    <article class="record detail">
+    <article class="detail">
       <p class="stamp"><time datetime={d.date.toISOString().slice(0, 10)}>{formatDate(d.date, lang)}</time> · {kindLabel}</p>
       <h1>{d.title}</h1>
       {where && <p class="record-where">{where}</p>}

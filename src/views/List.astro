@@ -39,7 +39,7 @@ const note = t(lang, 'germanOnly');
                     <time datetime={d.date.toISOString().slice(0, 10)}>{formatDate(d.date, lang)}</time>
                     {kind === 'talks' && isUpcoming(d.date) && <><br /><span class="upcoming">{t(lang, 'upcoming')}</span></>}
                   </p>
-                  <div>
+                  <div class="record-body">
                     <h3 class="record-title"><a class="record-link" href={detailHref(lang, kind, e)}>{d.title}</a></h3>
                     {where && <p class="record-where">{where}</p>}
                     {d.excerpt && <p class="record-text">{d.excerpt}</p>}

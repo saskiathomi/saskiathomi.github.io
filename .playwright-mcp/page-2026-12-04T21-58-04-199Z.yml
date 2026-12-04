@@ -1,0 +1,155 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Saskia Thomi" [ref=e5] [cursor=pointer]:
+        - /url: /en/
+      - group [ref=e6]:
+        - navigation "Menu" [ref=e7]:
+          - list [ref=e8]:
+            - listitem [ref=e9]:
+              - link "Current Research" [ref=e10] [cursor=pointer]:
+                - /url: /en/research/
+            - listitem [ref=e11]:
+              - link "Publications" [ref=e12] [cursor=pointer]:
+                - /url: /en/publications/
+            - listitem [ref=e13]:
+              - link "Talks" [ref=e14] [cursor=pointer]:
+                - /url: /en/talks/
+            - listitem [ref=e15]:
+              - link "Teaching" [ref=e16] [cursor=pointer]:
+                - /url: /en/teaching/
+            - listitem [ref=e17]:
+              - link "Media" [ref=e18] [cursor=pointer]:
+                - /url: /en/media/
+            - listitem [ref=e19]:
+              - link "CV" [ref=e20] [cursor=pointer]:
+                - /url: /en/cv/
+          - list "Language" [ref=e21]:
+            - listitem [ref=e22]:
+              - link "DE" [ref=e23] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e24]:
+              - link "EN" [ref=e25] [cursor=pointer]:
+                - /url: /en/
+            - listitem [ref=e26]:
+              - link "FR" [ref=e27] [cursor=pointer]:
+                - /url: /fr/
+  - main [ref=e28]:
+    - region "Dr. Saskia Thomi" [ref=e29]:
+      - generic [ref=e30]:
+        - figure [ref=e31]:
+          - img "Saskia Thomi" [ref=e32]
+        - list "Profiles" [ref=e33]:
+          - listitem [ref=e34]:
+            - link "CV" [ref=e35] [cursor=pointer]:
+              - /url: /en/cv/
+          - listitem [ref=e39]:
+            - link "ORCID" [ref=e40] [cursor=pointer]:
+              - /url: https://orcid.org/0009-0000-1676-4476
+          - listitem [ref=e44]:
+            - link "Unifr profile" [ref=e45] [cursor=pointer]:
+              - /url: https://www.unifr.ch/directory/en/people/113526/e9cc2
+      - heading "Dr. Saskia Thomi" [level=1] [ref=e49]
+      - generic [ref=e50]:
+        - paragraph [ref=e51]: Family, inheritance and religion law – with a focus on the people the current legal system leaves out.
+        - generic [ref=e52]:
+          - heading "Currently" [level=2] [ref=e53]
+          - list [ref=e54]:
+            - listitem [ref=e55]: Postdoctoral researcher, Institute of Family Research and Counselling, University of Fribourg
+            - listitem [ref=e56]: Habilitation on the testamentary capacity of persons with disabilities
+            - listitem [ref=e57]: Expert contributor to the World Bank Group’s «Women, Business and the Law»
+            - listitem [ref=e58]: Partner of the CUREDI project, Max Planck Institute for Social Anthropology
+        - link "Contact for talks & media" [ref=e60] [cursor=pointer]:
+          - /url: /en/contact/
+      - region "Recent & upcoming" [ref=e64]:
+        - heading "Recent & upcoming" [level=2] [ref=e65]
+        - list [ref=e66]:
+          - listitem [ref=e67]:
+            - paragraph [ref=e68]:
+              - time [ref=e69]: 23 Nov 2026
+              - text: · Talk
+            - heading [level=3] [ref=e70]:
+              - link "Diskrepanz zwischen Recht und Realität – Grosseltern im Familienrecht" [ref=e71] [cursor=pointer]:
+                - /url: /en/talks/grosseltern-im-familienrecht/
+            - paragraph [ref=e72]: Basel
+          - listitem [ref=e73]:
+            - paragraph [ref=e74]:
+              - time [ref=e75]: Nov 2026
+              - text: · Media
+            - heading [level=3] [ref=e76]:
+              - link "Care-Arbeit rechtlich absichern – die Verantwortungsgemeinschaft als Vorschlag" [ref=e77] [cursor=pointer]:
+                - /url: /en/media/podcast-bunt-lieben-care-arbeit/
+            - paragraph [ref=e78]: Podcast bunt_lieben
+          - listitem [ref=e79]:
+            - paragraph [ref=e80]:
+              - time [ref=e81]: Oct 2026
+              - text: · Publication
+            - heading [level=3] [ref=e82]:
+              - link "Entwicklungen im Familienrecht (1/2) / Le point sur le droit de la famille (1/2)" [ref=e83] [cursor=pointer]:
+                - /url: /en/publication/2026-10-01-entwicklungen-im-familienrecht-1/
+            - paragraph [ref=e84]: Schweizerische Juristen-Zeitung (SJZ), Oktober 2026
+          - listitem [ref=e85]:
+            - paragraph [ref=e86]:
+              - time [ref=e87]: Sep 2026
+              - text: · Talk
+            - heading [level=3] [ref=e88]:
+              - link "Care-Arbeit im Zivilrecht" [ref=e89] [cursor=pointer]:
+                - /url: /en/talks/care-arbeit-im-zivilrecht/
+            - paragraph [ref=e90]: Bern
+    - region "About" [ref=e91]:
+      - generic [ref=e92]:
+        - heading "About" [level=2] [ref=e93]
+        - generic [ref=e94]:
+          - paragraph [ref=e95]: I am a postdoctoral researcher at the Institute of Family Research and Counselling of the University of Fribourg. I am passionate about researching family law, law of succession, law and religion and equality issues.
+          - paragraph [ref=e96]:
+            - text: I advocate for financial security for care workers. With the ‘Verantwortungsgemeinschaft’, I have developed a concrete proposal for the
+            - strong [ref=e97]: regulation of care work
+            - text: in Swiss civil law.
+          - paragraph [ref=e98]:
+            - text: My postdoctoral thesis focuses on the
+            - strong [ref=e99]: capacity to make a will of people with disabilities
+            - text: . I am interested in the question of how the rights conferred by the Convention on the Rights of Persons with Disabilities can be implemented in relation to wills. In inheritance law, I also work on
+            - strong [ref=e100]: digital inheritance
+            - text: in Switzerland and Türkiye.
+          - paragraph [ref=e101]:
+            - text: Another of my priorities is the recognition and promotion of
+            - strong [ref=e102]: ‘alternative’ living arrangements
+            - text: in law (as in alternative to married parents and their children). I conduct research on legal and contractual options for people who wish to legally regulate their relationship but are in non-marital relationships - be it de facto cohabitation, polyamorous relationships, rainbow families, cohabiting relationships or other forms of relationships.
+          - paragraph [ref=e103]:
+            - text: My research has a particular focus on
+            - strong [ref=e104]: minorities
+            - text: and I am interested in groups that are left out or neglected in the current legal system and how they can best assert their rights.
+          - paragraph [ref=e105]:
+            - text: I have been following developments in
+            - strong [ref=e106]: law and religion
+            - text: with great interest since my studies. In addition to my roles as a free collaborator at the Institute of Law and Religion and partner of the
+            - link "CUREDI project" [ref=e107] [cursor=pointer]:
+              - /url: https://www.curedi-law.de/
+            - text: at the Max Planck Institute for Social Anthropology, I am particularly interested in the rights and obligations of religious communities recognised under public law. I also have knowledge of internal religious law.
+          - paragraph [ref=e108]: I am an expert contributor to the World Bank Group’s «Women, Business and the Law» project.
+          - paragraph [ref=e109]: In addition to my legal expertise, I hold a Diploma of Advanced Studies in University Didactics and Educational Technology.
+          - paragraph [ref=e110]:
+            - text: You can find more about my ongoing projects under
+            - link "Current Research" [ref=e111] [cursor=pointer]:
+              - /url: /en/research/
+            - text: .
+  - contentinfo [ref=e112]:
+    - generic [ref=e113]:
+      - paragraph [ref=e114]: Dr. utr. iur. Saskia Thomi
+      - list [ref=e115]:
+        - listitem [ref=e116]:
+          - link "saskia.thomi@unifr.ch" [ref=e117] [cursor=pointer]:
+            - /url: mailto:saskia.thomi@unifr.ch
+        - listitem [ref=e121]:
+          - link "ORCID" [ref=e122] [cursor=pointer]:
+            - /url: https://orcid.org/0009-0000-1676-4476
+        - listitem [ref=e126]:
+          - link "University of Fribourg profile" [ref=e127] [cursor=pointer]:
+            - /url: https://www.unifr.ch/directory/en/people/113526/e9cc2
+  - generic [ref=e133]:
+    - button "Menu" [ref=e134]
+    - button "Inspect" [ref=e140]
+    - button "Audit" [ref=e144]
+    - button "Settings" [ref=e149]

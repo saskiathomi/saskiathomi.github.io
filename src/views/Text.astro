@@ -1,9 +1,10 @@
 ---
-// Research and CV: a translated Markdown page, shaped into tiles or dated rows by
-// src/lib/page-sections.mjs; the CV adds the generated lists.
+// Research and CV: a translated Markdown page, shaped into topic sections or dated rows by
+// src/lib/page-sections.mjs; the CV adds the generated lists, research a topic index.
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { detailHref, formatDate, page, sorted, type ListKind } from '../lib/content';
+import Icon from '../components/Icon.astro';
+import { detailHref, formatDate, page, sorted, topicLinks, type ListKind } from '../lib/content';
 import { t, type Lang } from '../i18n';
 
 interface Props { lang: Lang; name: 'research' | 'cv'; }
@@ -12,12 +13,20 @@ const entry = await page(lang, name);
 const { Content } = await render(entry);
 const lists: ListKind[] = name === 'cv' ? ['publications', 'talks', 'teaching', 'media'] : [];
 const data = await Promise.all(lists.map((k) => sorted(k)));
+const topics = name === 'research' ? await topicLinks(lang) : [];
 ---
 <Base lang={lang} route={`/${name}/`} title={entry.data.title} current={name}>
   <div class="page">
-    <header class="page-head"><h1 class="page-title">{entry.data.title}</h1></header>
+    <header class="page-head">
+      <h1 class="page-title">{entry.data.title}</h1>
+      {topics.length > 0 && (
+        <nav class="topic-index" aria-label={t(lang, 'topics')}>
+          <ul>{topics.map((topic) => <li><a href={topic.href}><Icon name="arrow" /> {topic.label}</a></li>)}</ul>
+        </nav>
+      )}
+    </header>
     {name === 'research' ? (
-      <div class="tiles"><Content /></div>
+      <div class="topics"><Content /></div>
     ) : (
       <div class="cv">
         <Content />

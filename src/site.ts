@@ -4,10 +4,13 @@ export const site = {
   email: 'saskia.thomi@unifr.ch',
   orcid: 'https://orcid.org/0009-0000-1676-4476',
   unifr: 'https://www.unifr.ch/directory/en/people/113526/e9cc2',
+  // The contact form (/contact/) is delivered by FormSubmit (formsubmit.co), which forwards each message to this address.
+  // The very first message sends an activation email to the address; after a click on its link, messages arrive normally.
+  form: 'https://formsubmit.co/saskia.thomi@unifr.ch',
 };
 
-// The four topic tabs. `section` is the start of the matching heading on the
-// research page in each language; the tab links straight to that section.
+// The four research topics, linked from the index at the top of the research page. `section` is the start of the matching heading on the
+// research page in each language; the index links straight to that section.
 export const topics = [
   {
     label: { de: 'Care-Arbeit', en: 'Care work', fr: 'Travail de care' },

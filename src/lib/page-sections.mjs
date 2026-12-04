@@ -1,7 +1,7 @@
 // Build-time shaping (a Sätteri hast plugin) of the translated CV and research pages (src/content/pages/*/).
 //
 // Both pages: every `## heading` and what follows it is wrapped in a <section>.
-//   research.md → <section class="tile">, laid out as a grid of tiles.
+//   research.md → <section class="topic">, one continuous column of topics.
 //   cv.md       → <section class="cv-section">; list items written as
 //                 "seit März 2026: Postdoktorandin" are split into a typed date
 //                 column and the text, and nested items become plain lines.
@@ -81,7 +81,7 @@ function shapeEntry(li) {
 
 function shape(tree, page) {
   if (page === 'research') {
-    sectionize(tree, 'tile');
+    sectionize(tree, 'topic');
     return;
   }
   for (const section of sectionize(tree, 'cv-section')) {

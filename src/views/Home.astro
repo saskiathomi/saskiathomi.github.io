@@ -14,11 +14,18 @@ const home = await page(lang, 'home');
 const { Content } = await render(home);
 const items = await news(lang, 4);
 ---
-<Base lang={lang} route="/" tabs={false}>
+<Base lang={lang} route="/">
   <section class="home" aria-labelledby="name">
-    <figure class="portrait">
-      <Image src={portrait} alt="Saskia Thomi" widths={[240, 400, 640]} sizes="(min-width: 76em) 17rem, (min-width: 64em) 15rem, (min-width: 40em) 11rem, 6.5rem" loading="eager" fetchpriority="high" />
-    </figure>
+    <div class="home-side">
+      <figure class="portrait">
+        <Image src={portrait} alt="Saskia Thomi" widths={[240, 400, 640]} sizes="(min-width: 76em) 17rem, (min-width: 64em) 15rem, (min-width: 40em) 11rem, 6.5rem" loading="eager" fetchpriority="high" />
+      </figure>
+      <ul class="profile-links" aria-label={t(lang, 'links')}>
+        <li><a href={path(lang, '/cv/')}><Icon name="cv" /> {t(lang, 'cv')}</a></li>
+        <li><a href={site.orcid}><Icon name="orcid" /> ORCID</a></li>
+        <li><a href={site.unifr}><Icon name="institution" /> {t(lang, 'profileShort')}</a></li>
+      </ul>
+    </div>
     <div class="home-name">
       <h1 id="name">Dr. Saskia Thomi</h1>
     </div>
@@ -31,9 +38,7 @@ const items = await news(lang, 4);
         </div>
       )}
       <div class="home-actions">
-        <a class="btn" href={`mailto:${site.email}`}><Icon name="mail" /> {t(lang, 'contact')}</a>
-        <a class="btn btn--quiet" href={path(lang, '/cv/')}>{t(lang, 'cv')}</a>
-        <a class="text-link" href={site.orcid}>ORCID <Icon name="external" /></a>
+        <a class="btn" href={path(lang, '/contact/')}><Icon name="mail" /> {t(lang, 'contact')}</a>
       </div>
     </div>
     <section class="home-news" aria-labelledby="recent">

@@ -1,10 +1,11 @@
 ---
 name: Saskia Thomi
-description: A card-catalogue drawer of one researcher's work, set in a dark reading drawer inside the purple of the feminist movement.
+description: One continuous, open dark page of a researcher's work, bracketed in the purple of the feminist movement.
 colors:
-  pressboard: "#3d1a5b"
-  guide-1: "#5b2484"
   guide-2: "#6a2c91"
+  pressboard: "#3d1a5b"
+  rule: "#8b4bb4"
+  guide-1: "#5b2484"
   guide-3: "#74339c"
   guide-4: "#7d3aa6"
   stamp: "#c6a2e6"
@@ -15,9 +16,7 @@ colors:
   ink: "#ebe7f0"
   ink-2: "#b3abbe"
   line: "#36313e"
-  line-strong: "#4a4256"
   quiet-border: "#5a4f68"
-  mark-wash: "#3a2b4a"
   on-dark: "#f3eef8"
   on-dark-2: "#d6c8e3"
   focus-on-dark: "#f2c4ff"
@@ -37,21 +36,15 @@ typography:
     letterSpacing: "-0.015em"
   title:
     fontFamily: "Source Serif 4 Variable, Georgia, serif"
-    fontSize: "clamp(1.25rem, 1.8vw, 1.5rem)"
+    fontSize: "clamp(1.35rem, 2.2vw, 1.7rem)"
     fontWeight: 600
     lineHeight: 1.25
     letterSpacing: "-0.015em"
-  guide:
-    fontFamily: "Source Serif 4 Variable, Georgia, serif"
-    fontSize: "clamp(1rem, 1.5vw, 1.3rem)"
-    fontWeight: 600
-    lineHeight: 1.15
-    letterSpacing: "-0.01em"
   record-title:
     fontFamily: "Source Serif 4 Variable, Georgia, serif"
-    fontSize: "1.05rem"
+    fontSize: "1.15rem"
     fontWeight: 600
-    lineHeight: 1.35
+    lineHeight: 1.3
     letterSpacing: "-0.005em"
   lead:
     fontFamily: "Source Serif 4 Variable, Georgia, serif"
@@ -79,15 +72,52 @@ rounded:
   focus: "2px"
   chip: "3px"
   control: "4px"
-  panel: "6px"
-  tab: "10px"
+  menu: "6px"
 spacing:
   gutter: "clamp(1rem, 3.6vw, 3.5rem)"
-  pad: "clamp(1.25rem, 3vw, 2.75rem)"
-  record-gap: "0.75rem"
-  tile-gap: "1.5rem"
-  max: "86rem"
+  shell: "86rem"
+  rail: "17rem"
+  measure: "68ch"
+  row-gap: "clamp(1.25rem, 2vw, 1.6rem)"
+  section-gap: "clamp(3rem, 6vw, 4.5rem)"
+  date-column: "9.5rem"
+  cv-date-column: "10.5rem"
 components:
+  top-band:
+    backgroundColor: "{colors.guide-2}"
+    height: "5px"
+    width: "100%"
+  footer:
+    backgroundColor: "{colors.pressboard}"
+    textColor: "{colors.on-dark}"
+    typography: "{typography.interface}"
+    padding: "clamp(2.25rem, 4vw, 3rem) clamp(1rem, 3.6vw, 3.5rem) clamp(2.5rem, 5vw, 3.5rem)"
+  section-mark:
+    backgroundColor: "{colors.rule}"
+    width: "2rem"
+    height: "3px"
+  section-mark-target:
+    backgroundColor: "{colors.stamp}"
+    width: "5rem"
+    height: "3px"
+  record-row:
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
+    typography: "{typography.record-title}"
+    padding: "{spacing.row-gap} 0"
+  record-row-hover:
+    textColor: "{colors.stamp}"
+  row-hover-line:
+    backgroundColor: "{colors.rule}"
+    width: "2px"
+  stamp:
+    textColor: "{colors.stamp}"
+    typography: "{typography.label}"
+  upcoming-mark:
+    textColor: "{colors.stamp}"
+    typography: "{typography.label}"
+    rounded: "{rounded.chip}"
+    padding: "0.1rem 0.4rem"
   button-primary:
     backgroundColor: "{colors.guide-2}"
     textColor: "{colors.white}"
@@ -106,82 +136,71 @@ components:
   button-small:
     rounded: "{rounded.control}"
     padding: "0.4rem 0.7rem"
-  guide-tab:
-    backgroundColor: "{colors.guide-2}"
-    textColor: "{colors.white}"
-    typography: "{typography.guide}"
-    rounded: "{rounded.tab}"
-    padding: "0.75rem 1rem 0.8rem"
-  record-card:
-    backgroundColor: "{colors.card}"
+  topic-index-link:
     textColor: "{colors.ink}"
-    rounded: "{rounded.panel}"
-    padding: "1rem 1.15rem 1.1rem"
-  record-row:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.panel}"
-    padding: "1.25rem 1.4rem 1.35rem"
-  research-tile:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.ink-2}"
-    rounded: "{rounded.panel}"
-    padding: "clamp(1.5rem, 2.6vw, 2.25rem) clamp(1.35rem, 2.8vw, 2.5rem)"
-  stamp:
-    textColor: "{colors.stamp}"
-    typography: "{typography.label}"
+    typography: "{typography.interface}"
+    padding: "0.3rem 0"
   language-chip-active:
     backgroundColor: "{colors.on-dark}"
     textColor: "{colors.pressboard}"
     typography: "{typography.label}"
     rounded: "{rounded.chip}"
     padding: "0.45rem 0.5rem"
+  mobile-menu:
+    backgroundColor: "{colors.guide-1}"
+    textColor: "{colors.on-dark}"
+    rounded: "{rounded.menu}"
+    padding: "1rem 1.25rem"
 ---
 
 # Design System: Saskia Thomi
 
 ## Overview
 
-**Creative North Star: "The Card Catalogue Drawer"**
+**Creative North Star: "The Open Ledger"**
 
-The site is a library drawer pulled open on an aubergine pressboard desk. Purple guide cards stand up out of the drawer as the four research topics. Everything she has written or said sits inside the drawer as a quiet dated record. The drawer itself is dark: a violet-tinged near-black, like a reading room at night, so the purple frame reads as rich colour and the text as calm, warm light. The voice is scholarly rather than corporate: a book serif for everything a person reads, a plain sans for dates and controls.
+The site is one continuous, open dark page, read top to bottom like a well-set ledger of a scholar's work. There are no containers: no frame, no inset surface, no cards, no tiles, no panels. Typography, spacing and 1px hairlines carry all of the structure. The ground is a violet-tinged near-black, a reading room at night, so the text reads as calm, warm light and the purple of the feminist movement reads as rich colour wherever it appears.
 
-Density is moderate and unhurried. The pressboard frames every page (header above, footer below); the dark drawer is the single working surface where all reading happens. Depth is almost nil: panels rest flat with a hairline ring and lift only when pointed at or focused. The home page is kept spare: portrait, name, one-line positioning, Currently, two actions, and a short list of recent items as plain rows. It carries no topic tabs and no boxed cards.
+Purple brackets the page rather than boxing it. A thin band of movement purple runs across the top edge, a full-width aubergine footer closes the bottom, and in between purple appears only as small, exact marks: a short rule above every section heading, a line that draws down beside a row when it is pointed at, lavender dates and labels, and the one solid primary button. The voice is scholarly rather than corporate: a book serif for everything a person reads, a plain sans for dates and controls.
 
-Confirmed rejections: the academicpages sidebar-bio template; the headline over a row of feature cards; a light, white drawer; red rules and highlights; bold highlight words mixed into running text with links; a typewriter face for dates.
+Density is moderate and unhurried. Records are plain rows on hairlines with a typed date column; long text sits in a single 68ch measure. Confirmed rejections: the box-like look (pressboard frame around an inset drawer, guide tabs, record cards, research tiles, panels, lift shadows); the academicpages sidebar-bio template; the headline over a row of feature cards; red anywhere; bold highlight words in running text; a typewriter or monospace face for dates; eyebrow labels over headlines.
 
 **Key Characteristics:**
-- Purple as area, not accent: pressboard ground plus four guide-card steps, around a dark violet-grey drawer.
-- Source Serif 4 for names, titles and text; Source Sans 3 for dates, labels and interface.
-- Lavender is the only accent on the drawer: stamps, link underlines, focus, the nav underline.
-- Quiet panels with softly rounded corners and a hairline ring, flat at rest.
-- One ruled grid; a typed date column or a stamp line on every dated item.
+- One continuous dark ground (drawer) from top band to footer; nothing is boxed.
+- Purple as brackets and marks: a 5px top band, an aubergine footer, a 2rem section mark, lavender ink, the primary button.
+- Source Serif 4 reads; Source Sans 3 operates.
+- Records are plain rows separated by hairlines, with a lavender date column.
+- Motion is small and drawn: a line grows, a mark stretches, a title changes colour.
 
 ## Colors
 
-A purple field system around a dark, faintly violet drawer, with lavender as the single accent and no red.
+A dark, faintly violet page bracketed by movement purple, with lavender as the single accent on the ground and no red.
 
 ### Primary
-- **Aubergine Pressboard** (pressboard): the page ground behind header and footer, the browser theme colour, and the text of the active language chip.
-- **Guide Card Purples** (guide-1 to guide-4): four close steps of the movement purple. Solid fills of the topic tabs (guide-2, guide-3, guide-4, guide-1 left to right) and the open mobile menu panel (guide-1). guide-2 fills the primary button, guide-4 is its hover.
-- **Stamp Lavender** (stamp): the one accent on the drawer. Dates, kinds and short labels; list markers and Currently dashes; the outlined Upcoming mark; the focus ring; the nav hover/current underline; link underlines at 55% opacity.
+- **Movement Purple** (guide-2): the 5px band across the top edge of every page and the fill of the primary button. The brightest solid purple on the page and the rarest.
+- **Aubergine Pressboard** (pressboard): the full-width footer ground, and the text of the active language chip. Closes the page as one solid field.
+- **Section Rule Violet** (rule): the short section mark above every section heading and the 2px line that draws beside a list row on hover or focus. Purple as a line, never as a fill.
+
+### Secondary
+- **Stamp Lavender** (stamp): the one accent on the dark ground. Dates, kinds and short labels; list markers and the Currently dashes; the outlined Upcoming mark; the focus ring; the nav hover/current underline; a hovered row's title; the topic-index arrows; link underlines at 55% opacity in research and About text. The targeted section mark turns this colour.
+- **Guide Purples** (guide-1, guide-3, guide-4): supporting steps of the movement purple, each with one job. guide-1 fills the open mobile menu; guide-3 is the text-selection fill and the scrollbar thumb; guide-4 is the primary button's hover fill.
 
 ### Neutral
-- **Night Drawer** (drawer): the dark working surface under all content.
-- **Panel** (card): research tiles, record cards on list pages, the citation block, the portrait backdrop.
-- **Heading Lavender-White** (heading): page titles, the name, section and tile headings, quiet-button text.
-- **Ink** (ink) and **Faded Ink** (ink-2): body text and link text; secondary text (venues, notes, tile body).
+- **Night Ground** (drawer): the single page ground behind everything between the top band and the footer, and the browser theme colour.
+- **Placeholder** (card): one step lighter than the ground; only the skip link and the portrait's backdrop while it loads. Never a content surface.
+- **Heading Lavender-White** (heading): page titles, the name, section and group headings, quiet-button text.
+- **Ink** (ink) and **Faded Ink** (ink-2): body text, record titles and in-text links; secondary text (venues, excerpts, notes, CV sub-lines, the citation).
 - **Link Glow** (link-hover): link text on hover.
-- **Hairline** (line): the 1px ring around resting panels and dividers between rows.
-- **Strong Hairline** (line-strong): the rule above CV sections and long-form section headings.
+- **Hairline** (line): the 1px divider between rows, above Currently, between CV entries and around the citation.
 - **Quiet Border** (quiet-border): the outline of the quiet button.
-- **Mark Wash** (mark-wash): the brief fill when a topic tab lands on its research tile.
-- **Pressboard Light** (on-dark), **Pressboard Muted** (on-dark-2), **Focus Lilac** (focus-on-dark): text, inactive language codes and the focus ring on the pressboard.
+- **Pressboard Light** (on-dark), **Pressboard Muted** (on-dark-2), **Focus Lilac** (focus-on-dark): bar and footer text, inactive language codes, and the focus ring in the bar and footer.
 
 ### Named Rules
-**The Purple Owns Areas Rule.** Purple arrives as whole fields: the pressboard, a guide tab, the primary button. On the drawer it appears only as lavender ink and lines, never as tinted panels or gradients.
+**The No Containers Rule.** Nothing on the page sits in a box. No background fills behind content, no rings, no rounded panels, no lift shadows; structure comes from type, space and 1px hairlines. The only filled regions are the top band, the footer, buttons, chips and the mobile menu.
 
-**The One Accent Rule.** On the dark drawer the only accent is stamp lavender. No red, no second accent colour; emphasis comes from weight, size and the heading tint.
+**The Purple Brackets Rule.** Solid purple appears at the edges of the page (the 5px top band and the footer) and in the primary button. Between them, purple is a line or ink: the section mark, the row line, lavender stamps. Never a tinted panel or a gradient.
+
+**The One Accent Rule.** On the dark ground the only accent is stamp lavender. No red, no second accent colour; emphasis comes from weight, size and the heading tint.
 
 ## Typography
 
@@ -193,100 +212,107 @@ A purple field system around a dark, faintly violet drawer, with lavender as the
 
 ### Hierarchy
 - **Display** (serif 700, clamp 2rem to 3.5rem, line-height 1.02, -0.015em): her name on the home page.
-- **Headline** (serif 700, clamp 2.25rem to 3.75rem, 1.15, -0.015em): page titles.
-- **Title** (serif 600): research tile headings (clamp 1.25rem to 1.5rem, 1.25), long-form section headings (clamp 1.35rem to 1.7rem), CV section and About headings (1.5rem), group titles (1.35rem).
-- **Guide** (serif 600, clamp 1rem to 1.3rem, 1.15): topic tab labels, white on purple; 1.05rem on phones.
-- **Record title** (serif 600, 1.05rem, 1.35): titles in the recent list and on records; 1.15rem on list rows.
-- **Lead** (serif 400, clamp 1.15rem to 1.35rem, 1.45, max 34ch): the one-line positioning.
-- **Body** (serif 400, 1.0625rem, 1.65): running text, capped at 68ch (62ch inside tiles at 1rem / 1.7). Secondary lines 0.9 to 0.97rem in faded ink.
-- **Interface** (sans 400/600, 0.95rem): brand (600, uppercase, 0.08em), menu links, buttons, text links, footer.
-- **Label** (sans 600, 0.78rem, 0.09em, uppercase, tabular numerals): dates, kinds, the Upcoming mark, and short labels such as Currently and Recent & Upcoming. Language codes 0.85rem, 0.08em.
+- **Headline** (serif 700, clamp 2.25rem to 3.75rem, 1.15, -0.015em): page titles. Detail-page titles use serif 600 at clamp 1.6rem to 2.4rem, -0.02em.
+- **Title** (serif 600, clamp 1.35rem to 1.7rem, 1.25, -0.015em): research topic and long-form section headings. CV section and About headings 1.5rem; publication group titles 1.35rem. Every one carries the section mark above it.
+- **Record title** (serif 600, 1.15rem, 1.3, -0.005em): titles on list rows; 1.05rem / 1.35 in the home page's recent rows.
+- **Lead** (serif 400, clamp 1.15rem to 1.35rem, 1.45, max 34ch): the one-line positioning on the home page.
+- **Body** (serif 400, 1.0625rem, 1.65): running text, capped at 68ch. Secondary lines 0.9 to 0.97rem in faded ink.
+- **Interface** (sans 600, 0.95rem, 1.2): buttons, text links, the topic index, the back link, menu links (400), footer. The brand, "Dr. Saskia Thomi", is the serif at 600, clamp 1.25rem to 1.5rem.
+- **Label** (sans 600, 0.78rem, 0.09em, uppercase, tabular numerals): dates, kinds, the Upcoming mark, and the short standalone labels Currently and Recent & Upcoming. Language codes 0.85rem, 0.08em.
 
 ### Named Rules
-**The Serif Reads, the Sans Operates Rule.** Everything a visitor reads as language is the serif. Dates, kinds, labels, navigation, buttons and the footer are the sans.
+**The Serif Reads, the Sans Operates Rule.** Everything a visitor reads as language is the serif. Dates, kinds, labels, navigation, buttons, the topic index and the footer are the sans.
 
 **The No Highlight Rule.** Running text carries no bold highlight words; `strong` renders at the surrounding weight. Links are the only marked words in a paragraph.
 
 ## Layout
 
-A centred column capped at 86rem with a fluid gutter (clamp 1rem to 3.5rem). The header (name bar, then the guide tabs on inner pages) sits on pressboard; the drawer below is inset by the gutter so the pressboard shows on both sides, and the footer returns to pressboard. Inner padding uses a fluid pad (clamp 1.25rem to 2.75rem).
+One continuous column on the page ground. The shell is centred and capped at 86rem with a fluid gutter (clamp 1rem to 3.5rem); content runs to the shell's right edge, and page headers are capped at 48rem. From 64em the CV and contact pages use the rail: a 15rem label column (17rem from 76em, the portrait's width, so every page shares one left line) beside a content column that fills the rest of the shell. The rail sticks to the top while the content scrolls. Measures are set on the text itself, never by capping the page, so nothing looks cut off short of the shell. Running text, research topics and the about text hold a 68ch measure. Pages open with clamp 2rem to 4rem of space above the title and close with clamp 4rem to 6.5rem before the footer.
 
-Guide tabs appear on every page except home: a 2 x 2 grid on phones, four equal columns from 48em, labels only. On the home page the drawer sits 0.5rem below the bar with 10px rounded top corners instead.
+Vertical rhythm: rows breathe on a fluid row gap (clamp 1.25rem to 1.6rem); sections and groups are separated by a larger section gap (clamp 3rem to 4.5rem) and the section mark, never by boxes.
 
-Home: on phones a small portrait beside the name, then intro, then Recent & Upcoming. From 40em the portrait takes its own column (11rem, 15rem from 64em); from 76em three columns: portrait 17rem, intro, and a 25rem Recent & Upcoming column of plain rows divided by hairlines. The About text below reuses the portrait column width.
+Lists: records stack as rows divided by 1px hairlines; from 48em each row splits into a 9.5rem lavender date column and the record. Talks, publications, teaching and media keep the old site's structure: a heading line (the group title with its section mark, on publications), then a list of rows spanning the full shell width, opened by a hairline. Rows have a 12rem date column from 76em, and title, venue and excerpt run to the right edge.
 
-Research: tiles in one column, two equal columns from 56em with a 1.5rem gap. Lists: records stack with a 0.75rem gap; from 48em each list row has a 9.5rem date column. CV entries use a 10.5rem date column from 40em, and CV sections a 15rem (17rem from 76em) heading column.
+Research: the page title with a wrapping topic index under it, then the topic sections; from 64em the topics sit in two columns across the full width (no boxes), each with its section mark.
 
-**The Ruled Grid Rule.** Every dated item aligns to a typed date column or a stacked stamp line above its title. New lists reuse the record row or the plain news row, not a new layout.
+CV: each section is a heading above its entries on narrow screens; from 64em a 15rem heading column (17rem from 76em) beside the entries. Entries use a 10.5rem date column from 40em.
+
+Home: on phones a small portrait (6.5rem) beside the name, then the intro, then Recent & Upcoming. Directly under the portrait sit the profile links (CV, ORCID, Unifr profile): a row under the name on phones, a stacked list under the photo from 40em. From 40em the portrait takes its own column (11rem, 15rem from 64em); from 76em three columns: portrait 17rem, intro, and a 25rem Recent & Upcoming column of plain rows. The About section below reuses the portrait column width as its heading column from 64em.
+
+Breakpoints: 40em, 48em, 60em (menu flattens into the bar), 64em, 76em.
+
+**The Ruled Rows Rule.** Every dated item aligns to a typed date column or a stamp line above its title, and rows are divided by hairlines. New lists reuse the record row or the plain recent row, not a new layout and never a card.
 
 ## Elevation & Depth
 
-Flat by default. Depth is a hairline ring at rest and a deep, soft lift as a response to pointer or focus. The open mobile menu and the portrait carry the same lift; nothing else is raised. Dark shadows need more opacity than on a light ground to read.
+Flat. The page has no resting shadows and no lifted surfaces; depth is replaced by hairlines and the contrast between the dark ground and the solid purple edges. The single exception is the open mobile menu, a floating disclosure panel that needs a shadow to separate from the page beneath it.
 
 ### Shadow Vocabulary
-- **Resting ring** (`box-shadow: 0 0 0 1px #36313e`): research tiles, record cards, the citation block.
-- **Lift** (`box-shadow: 0 2px 4px rgb(0 0 0 / 0.3), 0 14px 30px rgb(8 4 14 / 0.55)`): a record on hover or focus, the open mobile menu, the portrait.
+- **Menu float** (`box-shadow: 0 2px 4px rgb(0 0 0 / 0.3), 0 14px 30px rgb(8 4 14 / 0.55)`): the open mobile menu panel only.
 
 ### Named Rules
-**The One Lifted Card Rule.** Records rest flat and rise 3px only while pointed at or focused; tabs rise 4px on hover. Research tiles and recent rows never lift.
+**The Nothing Lifts Rule.** No row, image or section rises on hover. Interaction is drawn, not lifted: a line grows, a mark stretches, a colour shifts.
 
 ## Shapes
 
-Panels (research tiles, record cards) have softly rounded corners (6px) and no top rule. Guide tabs are rounded at the top only (10px 10px 0 0) so they read as tabs standing out of the drawer; on phones the top row is fully rounded. Controls are gently rounded (4px buttons, 3px language chips and Upcoming mark, 6px menu panel). The portrait is a 4:5 photo with a 1px hairline edge. Icons are drawn line icons, one 1.6 stroke on a 20px grid.
+The page's form language is lines, not shapes. Hairlines are 1px; the section mark is a flat 2rem by 3px bar; the row line is 2px wide; the top band is 5px. Corners appear only on controls: gently rounded buttons and the menu disclosure (4px), language chips and the Upcoming mark (3px), the mobile menu panel (6px), focus outlines (2px). The portrait is a square-cornered 4:5 photo with no frame and no shadow. Icons are drawn line icons, one 1.6 stroke on a 20px grid (arrow, external, mail, copy, menu, cv, orcid, institution, send).
 
 ## Components
 
+### Top Band and Footer (the purple brackets)
+- **Top band:** a 5px solid movement-purple border across the full top edge of the page, above the bar.
+- **Footer:** full-width aubergine ground, full name in sans 600, email, ORCID and university profile as light links with line icons; hover goes to white.
+
+### Section Mark (signature)
+A short flat bar of section-rule violet (2rem by 3px, 0.85rem above the heading) above every section heading: publication group titles, research topics, CV sections, About, and prose h2. When a research topic is reached from the topic index, its mark stretches to 5rem and turns lavender over 600ms with the house ease.
+
+### Record Rows (list pages)
+- **Form:** plain rows, no background, separated by 1px hairlines; padding is the row gap above and below.
+- **Content order:** lavender date (with an Upcoming mark on future talks), then title in ink, venue in faded ink, an optional excerpt clamped to three lines, running the full row width, and small quiet actions.
+- **Behaviour:** the whole row is the link target. On hover or focus a 2px section-rule line draws down the row's left edge in the gutter (320ms, top to bottom) and the title turns lavender; keyboard focus also draws the lavender outline around the row. Reduced motion shows the line without the draw.
+
+### Recent Rows (home)
+Plain rows with a stamp line (date, kind, optional Upcoming mark), the title in ink (serif 600, 1.05rem), the venue in faded ink, a 1px hairline between rows. Title hover turns link glow with a lavender underline.
+
+### Topic Index (research)
+A wrapping row of text links under the research page title: sans 600 at 0.95rem in ink, each led by a lavender arrow icon pointing down. Hover turns the label lavender. Shown on the Research page only.
+
+### Profile Links (home)
+CV, ORCID and the Unifr profile, directly under the portrait: sans 600 at 0.95rem in ink, each led by a lavender line icon at 1.15em (a document, an iD in a circle, an institution's columns). Hover turns the label link glow with a lavender underline. No external-link icon: the leading icons already say where each one goes.
+
+### Contact Form (/contact/)
+Page title and a serif lead (54ch), then the rail: on wide screens a stamp label and the plain email address on the left, the form at 40rem on the right; on phones the email follows the form. Labels are sans 600 at 0.88rem in faded ink; inputs and the textarea are transparent with a 1px quiet border (#5a4f68) and 4px corners, typed text in the serif. Hover lightens the border; focus draws the lavender outline and border; a field left invalid gets a 2px dashed lavender border (never red). The topic is a row of native radios with a guide-4 accent. The primary button sends (with a send icon) and reads "Sending …" while disabled. Success replaces the form with a section heading and a back link; a failed send keeps the input and shows the error with a lavender dash and the email as a fallback. Delivery goes through FormSubmit (`site.form`), so no mail client opens.
+
 ### Buttons
 - **Shape:** gently rounded (4px), 2px border matching the fill.
-- **Primary:** guide-2 fill, white sans 600 at 0.95rem, padding 0.7rem 1.05rem, optional leading line icon. Used for the main contact action and the 404 return.
+- **Primary:** movement-purple fill, white sans 600 at 0.95rem, padding 0.7rem 1.05rem, optional leading line icon. Used for the main contact action (which opens the contact form), sending the form, and the 404 return.
 - **Hover / Focus:** fill and border shift to guide-4 over 200ms; focus is the 2px lavender outline offset 3px.
 - **Quiet:** transparent with a quiet-border outline and heading-colour text; hover adds a 7% light wash and a lavender border.
 - **Small:** 0.4rem 0.7rem padding, 1.5px border, 0.85rem; used quiet inside records (Copy citation, Read, Open).
-- **Text link:** sans 600 with a trailing external icon, beside the buttons.
 
-### Guide Tabs (signature)
-Solid purple tabs in the four guide steps, rounded at the top, one white serif label each, no sub-line. Hover raises the tab 4px with the house ease. Shown on inner pages only.
-
-### Recent Rows (home)
-Plain rows, no box: a stamp line (date, kind, optional Upcoming mark), the title in ink (serif 600), the venue in faded ink, a 1px hairline between rows. Title hover turns link-glow with a lavender underline.
-
-### Research Tiles
-- **Corner Style:** 6px.
-- **Background:** panel on the drawer, resting ring, no top rule.
-- **Internal Padding:** clamp 1.5rem to 2.25rem vertical, clamp 1.35rem to 2.5rem horizontal.
-- **Content:** serif title, body in faded ink at 1rem / 1.7 capped at 62ch. Links in ink with a 55% lavender underline; no bold words.
-- **Behaviour:** a topic tab landing on a tile flashes it with mark wash for 1.6s.
-
-### Record Cards (list and detail pages)
-- **Corner Style:** 6px; panel background; resting ring.
-- **Internal Padding:** 1rem 1.15rem 1.1rem; list rows 1.25rem 1.4rem 1.35rem.
-- **Content order:** stamp line, record title, venue in faded ink, optional excerpt (3 lines) and small quiet actions.
-- **Behaviour:** the whole card is the link target; hover or focus lifts it 3px with the lift shadow over 260ms, and focus draws the lavender outline around the card.
-- **Detail page:** the same card full width (max 52rem), with the citation in a panel block and a Copy citation button.
+### Detail Page
+A 48rem column: stamp line (date and kind), the title, the venue in faded ink, prose, then the citation as plain faded text between two hairlines (no panel), small quiet actions, and a back link in sans 600 with a reversed arrow.
 
 ### Navigation
-Name in uppercase sans 600 (0.08em) at left on pressboard. From 60em the menu lies flat in the bar: 0.95rem sans links in pressboard light, current and hover marked with a 2px lavender underline; language codes set off by a hairline, the active one a light chip with pressboard text. Below 60em the menu is a disclosure button (hairline border, 4px) that opens a guide-1 panel with the lift shadow.
-
-### Footer
-Pressboard ground, full name in sans 600, email, ORCID and university profile as light links with line icons.
+"Dr. Saskia Thomi" in serif 600 (clamp 1.25rem to 1.5rem) at left. From 60em the menu lies flat in the bar: 0.95rem sans links in pressboard light, current and hover marked with a 2px lavender underline; language codes set off by a hairline, the active one a light chip with pressboard text. Below 60em the menu is a disclosure button (hairline border, 4px) that opens a guide-1 panel with the menu float shadow.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep the drawer dark (#1b1920) with panels one step lighter (#24212a) and a 1px hairline ring.
+- **Do** keep one continuous dark ground (#1b1920) from the top band to the footer, with structure carried by type, space and 1px hairlines (#36313e).
+- **Do** bring in purple as brackets and marks: the 5px top band, the aubergine footer, the 2rem by 3px section mark above every section heading, lavender dates and labels, and the primary button.
 - **Do** set names, titles and running text in Source Serif 4, and dates, labels, navigation and buttons in Source Sans 3.
 - **Do** type dates, kinds and short labels in Source Sans 3 600 uppercase at 0.78rem with 0.09em tracking and tabular numerals, in stamp lavender.
-- **Do** let purple fill whole regions (pressboard, guide tabs, primary button) and use lavender as the only accent on the drawer.
-- **Do** keep the home page spare: no topic tabs, recent items as plain rows, two actions.
-- **Do** keep motion to the eased lift (cubic-bezier(0.16, 1, 0.3, 1), 200 to 260ms) of tabs and records, and remove it under reduced motion.
+- **Do** answer hover and focus on a row with the drawn 2px line in the gutter and a lavender title, never with a box.
+- **Do** keep motion short and drawn (cubic-bezier(0.16, 1, 0.3, 1); 200ms colour, 320ms row line, 600ms section mark) and remove it under reduced motion.
 
 ### Don't:
-- **Don't** use red anywhere: no top rules, highlights, underlines or focus rings.
+- **Don't** put content in cards, tiles, panels or framed regions: no background fill, ring, radius or shadow behind records, research topics or the citation.
+- **Don't** bring back the pressboard frame around an inset drawer or purple guide tabs.
+- **Don't** fill areas of the ground with tinted purple or gradients; purple is a band, a footer, a line, ink or the primary button.
+- **Don't** use red anywhere: no rules, highlights, underlines or focus rings.
 - **Don't** put bold highlight words into running text; links are the only marked words.
-- **Don't** bring back a light or white drawer.
-- **Don't** add sub-lines to the topic tabs or make them tall tiles.
 - **Don't** set dates or labels in a typewriter or monospace face.
-- **Don't** lift panels at rest or give them hard or offset shadows; the resting state is the hairline ring.
 - **Don't** place a label above a headline as an eyebrow; stamp lines belong to records and stand alone as short section labels.
 - **Don't** use emoji or glyph icons; icons are the drawn line set.
 - **Don't** return to the sidebar-bio template or a headline over a row of feature cards.
