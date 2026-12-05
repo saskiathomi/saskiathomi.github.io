@@ -1,10 +1,12 @@
 ---
 import Icon from './Icon.astro';
 import { t, type Lang } from '../i18n';
-interface Props { lang: Lang; text: string; }
-const { lang, text } = Astro.props;
+// `link` renders it as a plain text action (list rows); the default is the small outlined button (detail page).
+interface Props { lang: Lang; text: string; variant?: 'button' | 'link'; }
+const { lang, text, variant = 'button' } = Astro.props;
+const cls = variant === 'link' ? 'text-action copy-cite' : 'btn btn--small btn--quiet copy-cite';
 ---
-<button type="button" class="btn btn--small btn--quiet copy-cite" data-text={text} data-done={t(lang, 'copied')}>
+<button type="button" class={cls} data-text={text} data-done={t(lang, 'copied')}>
   <Icon name="copy" /> <span>{t(lang, 'copy')}</span>
 </button>
 

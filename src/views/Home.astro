@@ -46,10 +46,10 @@ const items = await news(lang, 4);
       <ul class="news">
         {items.map((item) => (
           <li class="news-item">
-            <p class="stamp">
+            <p class="date">
               <time datetime={item.date.toISOString().slice(0, 10)}>{formatDate(item.date, lang)}</time>
               {' · '}{t(lang, item.kind)}
-              {item.upcoming && <span class="upcoming">{t(lang, 'upcoming')}</span>}
+              {item.upcoming && <>{' · '}<span class="upcoming">{t(lang, 'upcoming')}</span></>}
             </p>
             <h3 class="news-title">
               {item.href ? <a href={item.href}>{item.title}</a> : item.title}

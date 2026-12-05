@@ -288,7 +288,6 @@ li {
 }
 
 .page-head {
-  max-width: 48rem;
   margin-bottom: clamp(2.5rem, 5vw, 3.75rem);
 }
 
@@ -358,25 +357,29 @@ li {
   font-variant-numeric: tabular-nums;
 }
 
+/* Dates everywhere: month and year in sentence case, a quiet reference beside the title rather than a label. */
+.date {
+  margin: 0;
+  font: 400 0.92rem/1.45 var(--sans);
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The one accent a date line carries: plain lavender text, no chip. */
 .upcoming {
-  display: inline-block;
-  margin-left: 0.4rem;
-  padding: 0.1rem 0.4rem;
-  border: 1.5px solid var(--accent);
-  border-radius: 3px;
+  font-weight: 600;
   color: var(--accent);
 }
 
-/* ---------- Records: plain rows on hairlines ---------- */
+/* ---------- Records: plain rows, grouped by space alone ---------- */
 
 .records {
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 1px solid var(--line);
 }
 .records > li + li {
-  border-top: 1px solid var(--line);
+  margin-top: clamp(1.9rem, 3vw, 2.4rem);
 }
 
 .record {
@@ -407,7 +410,7 @@ li {
 }
 .record:has(.record-link:focus-visible) {
   outline: 2px solid var(--accent);
-  outline-offset: 4px;
+  outline-offset: 6px;
 }
 
 /* Pointing at a row: a purple line draws down its left edge, in the gutter, and the title turns lavender. */
@@ -415,8 +418,8 @@ li {
   content: '';
   position: absolute;
   left: calc(-1 * min(var(--gutter), 1.5rem) + 0.25rem);
-  top: var(--row-gap);
-  bottom: var(--row-gap);
+  top: 0.15rem;
+  bottom: 0.15rem;
   width: 2px;
   background: var(--rule);
   transform: scaleY(0);
@@ -439,26 +442,35 @@ li {
   color: var(--ink-2);
 }
 
-/* Rows on the list pages: a typed date column, then the record. */
+/* Rows on the list pages: a narrow date column on the title's baseline, then the record running to the right edge of
+   the page. No measure cap here: these are entries, not running prose, and a capped column beside empty space reads
+   as text cut off at random. */
 .record--row {
   display: grid;
-  gap: 0.35rem 2rem;
-  padding-block: var(--row-gap);
+  gap: 0.2rem 2rem;
+  align-items: baseline;
+}
+.record-date .upcoming {
+  display: block;
 }
 .record--row .record-title {
   margin: 0;
   font-size: 1.15rem;
+  /* Fill the column like the lines below it; balancing made titles visibly narrower than their venue lines. */
+  text-wrap: pretty;
 }
+/* The excerpt is reading text, so it sits a step brighter than the venue line and a clear gap below it. */
 .record--row .record-text {
-  margin: 0.55rem 0 0;
+  margin: 0.7rem 0 0;
   font-size: 0.97rem;
+  line-height: 1.6;
   text-wrap: wrap;
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
   line-clamp: 3;
   overflow: hidden;
-  color: var(--ink-2);
+  color: color-mix(in oklab, var(--ink) 82%, var(--drawer));
 }
 .record-actions {
   position: relative;
@@ -468,27 +480,50 @@ li {
   gap: 0.5rem;
   margin-top: 0.9rem;
 }
+.record--row .record-actions {
+  gap: 0.35rem 1.5rem;
+  margin-top: 0.75rem;
+}
 
 @media (min-width: 48em) {
   .record--row {
-    grid-template-columns: 9.5rem minmax(0, 1fr);
+    grid-template-columns: 8rem minmax(0, 1fr);
   }
 }
-@media (min-width: 76em) {
-  .record--row {
-    grid-template-columns: 12rem minmax(0, 1fr);
-    column-gap: 2.75rem;
-  }
-  .record--row .stamp {
-    padding-top: 0.25rem;
-  }
+
+/* A quiet text action in place of an outlined button: sans, lavender, underlined on pointing. */
+.text-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0;
+  border: 0;
+  background: none;
+  color: var(--stamp);
+  font: 600 0.85rem/1.2 var(--sans);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+  transition:
+    color 200ms var(--ease),
+    text-decoration-color 200ms var(--ease);
+}
+.text-action:hover {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+}
+.text-action:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .group + .group {
   margin-top: clamp(3rem, 6vw, 4.5rem);
 }
 .group-title {
-  margin-bottom: 1.1rem;
+  margin-bottom: 1.6rem;
   font-size: 1.35rem;
   font-weight: 600;
   color: var(--heading);
@@ -663,21 +698,18 @@ li {
   margin-bottom: 0.25rem;
 }
 
-/* Recent items: plain rows on hairlines, no boxes. */
+/* Recent items: plain rows held apart by space alone, like the list pages. */
 .news {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 1rem 0 0;
 }
-.news-item {
-  padding: 1rem 0 1.05rem;
-  border-bottom: 1px solid var(--line);
-}
-.news-item:last-child {
-  border-bottom: 0;
+.news-item + .news-item {
+  margin-top: 1.6rem;
 }
 .news-title {
   margin: 0.35rem 0 0;
+  text-wrap: pretty;
   font-size: 1.05rem;
   font-weight: 600;
   line-height: 1.35;
@@ -876,15 +908,20 @@ li {
 
 /* ---------- Detail page ---------- */
 
-.detail {
-  max-width: 48rem;
-}
+/* The heading, venue, citation and actions run to the right edge like the list rows; only the body text (.prose)
+   keeps the reading measure. */
 .detail h1 {
   margin: 0.6rem 0 0.5rem;
   font-size: clamp(1.6rem, 3.2vw, 2.4rem);
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--heading);
+  text-wrap: pretty;
+}
+/* A wider measure than the site's 68ch (about 100 characters a line), so the abstract sits close to the
+   full-width title above it without becoming hard to read. */
+.detail .prose {
+  max-width: 56rem;
 }
 .detail .record-where {
   font-size: 1rem;
@@ -948,7 +985,8 @@ li {
   gap: 0.2rem 1.75rem;
   align-items: baseline;
   padding: 0.85rem 0;
-  border-top: 1px solid var(--line);
+  /* Fainter than the site hairline: just enough to show where a multi-line entry ends. */
+  border-top: 1px solid color-mix(in oklab, var(--line) 50%, var(--drawer));
 }
 .cv-entry:first-child {
   border-top: 0;

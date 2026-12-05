@@ -37,7 +37,7 @@ const topics = name === 'research' ? await topicLinks(lang) : [];
               <ul class="cv-entries">
                 {data[i].map((e: any) => (
                   <li class="cv-entry">
-                    <span class="stamp cv-when">{formatDate(e.data.date, lang)}</span>
+                    <span class="date cv-when">{formatDate(e.data.date, lang)}</span>
                     <div class="cv-what">
                       <p class="cv-head"><a href={detailHref(lang, kind, e)}>{e.data.title}</a>{e.data.venue && <>, {e.data.venue}</>}</p>
                     </div>

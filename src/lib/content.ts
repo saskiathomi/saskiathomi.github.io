@@ -28,16 +28,15 @@ export async function sorted<K extends ListKind>(kind: K): Promise<CollectionEnt
 }
 
 /** Dates on the 1st of a month are month-only in the sources, so show them as "Okt. 2026". */
+// Dates read as month and year ("September 2026"); the day is never shown. A date on 1 or 2 January stands in
+// for "some time that year" (2 January only orders two items in the same year), so it shows the year alone.
 export function formatDate(date: Date, lang: Lang): string {
-  const monthOnly = date.getUTCDate() === 1;
+  const yearOnly = date.getUTCMonth() === 0 && date.getUTCDate() <= 2;
   return new Intl.DateTimeFormat(locales[lang], {
     timeZone: 'UTC',
     year: 'numeric',
-    month: 'short',
-    ...(monthOnly ? {} : { day: 'numeric' }),
-  })
-    .format(date)
-    .replace(/\bSept\b/, 'Sep');
+    ...(yearOnly ? {} : { month: 'long' }),
+  }).format(date);
 }
 
 export function isUpcoming(date: Date): boolean {

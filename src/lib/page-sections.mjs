@@ -73,7 +73,7 @@ function shapeEntry(li) {
 
   li.properties = { className: ['cv-entry'] };
   li.children = [
-    el('span', 'stamp cv-when', when ? [{ type: 'text', value: when }] : []),
+    el('span', 'date cv-when', when ? [{ type: 'text', value: when }] : []),
     el('div', 'cv-what', [el('p', nested.length ? 'cv-head cv-head--strong' : 'cv-head', head), ...lines]),
   ];
   return Boolean(when);

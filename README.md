@@ -23,8 +23,9 @@ the fields. It appears on the Talks page, in the CV, and (if it is among the new
 items) under "Recent & upcoming" on the front page. Talks with a future date are
 marked "Upcoming". The same goes for publications and media.
 
-Dates on the 1st of a month are shown as month and year only ("Oct 2026"), so use
-`YYYY-MM-01` when the exact day is unknown.
+Dates are always shown as month and year ("October 2026"); the day is never shown, so
+`YYYY-MM-01` is fine when the exact day is unknown. A date on 1 or 2 January shows the
+year alone ("2024"): use `YYYY-01-01` when only the year is known.
 
 Publications, talks, teaching and media are written once, in their original language,
 and appear in all three language versions. The front page, research page and CV

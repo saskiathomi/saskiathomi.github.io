@@ -35,9 +35,9 @@ const note = t(lang, 'germanOnly');
             return (
               <li>
                 <article class="record record--row">
-                  <p class="stamp">
+                  <p class="date record-date">
                     <time datetime={d.date.toISOString().slice(0, 10)}>{formatDate(d.date, lang)}</time>
-                    {kind === 'talks' && isUpcoming(d.date) && <><br /><span class="upcoming">{t(lang, 'upcoming')}</span></>}
+                    {kind === 'talks' && isUpcoming(d.date) && <span class="upcoming">{t(lang, 'upcoming')}</span>}
                   </p>
                   <div class="record-body">
                     <h3 class="record-title"><a class="record-link" href={detailHref(lang, kind, e)}>{d.title}</a></h3>
@@ -45,9 +45,9 @@ const note = t(lang, 'germanOnly');
                     {d.excerpt && <p class="record-text">{d.excerpt}</p>}
                     {(d.citation || d.paperurl || d.link) && (
                       <div class="record-actions">
-                        {d.citation && <CopyCitation lang={lang} text={d.citation} />}
+                        {d.citation && <CopyCitation lang={lang} text={d.citation} variant="link" />}
                         {(d.paperurl || d.link) && (
-                          <a class="btn btn--small btn--quiet" href={d.paperurl ?? d.link}>
+                          <a class="text-action" href={d.paperurl ?? d.link}>
                             {t(lang, d.paperurl ? 'read' : 'open')} <Icon name="external" />
                           </a>
                         )}
