@@ -55,8 +55,9 @@ export interface NewsItem {
   upcoming: boolean;
 }
 
-/** Newest talks, publications, media entries and news files, merged and sorted. */
-export async function news(lang: Lang, limit = 4): Promise<NewsItem[]> {
+/** Talks, publications, media entries and news files for the home page, newest first: everything still ahead
+ * (up to `upcomingLimit`), then the most recent past items (up to `recentLimit`). */
+export async function news(lang: Lang, recentLimit = 4, upcomingLimit = 6): Promise<{ upcoming: NewsItem[]; recent: NewsItem[] }> {
   const [pubs, talks, media, extra] = await Promise.all([
     getCollection('publications'),
     getCollection('talks'),
@@ -78,7 +79,7 @@ export async function news(lang: Lang, limit = 4): Promise<NewsItem[]> {
       date: e.data.date,
       where: e.data.venue,
       href: detailHref(lang, 'publications', e),
-      upcoming: false,
+      upcoming: isUpcoming(e.data.date),
     })),
     ...media.map((e) => ({
       kind: 'kind_media' as Key,
@@ -86,7 +87,7 @@ export async function news(lang: Lang, limit = 4): Promise<NewsItem[]> {
       date: e.data.date,
       where: e.data.venue,
       href: detailHref(lang, 'media', e),
-      upcoming: false,
+      upcoming: isUpcoming(e.data.date),
     })),
     ...extra.map((e) => ({
       kind: 'kind_news' as Key,
@@ -97,14 +98,15 @@ export async function news(lang: Lang, limit = 4): Promise<NewsItem[]> {
       upcoming: isUpcoming(e.data.date),
     })),
   ];
+  // Reverse chronological throughout: the furthest-ahead item first, down to the most recent past one.
   items.sort((a, b) => b.date.valueOf() - a.date.valueOf());
-  // Upcoming items first (soonest first), then the most recent past ones.
-  const upcoming = items.filter((i) => i.upcoming).reverse();
-  const past = items.filter((i) => !i.upcoming);
-  return [...upcoming, ...past].slice(0, limit);
+  return {
+    upcoming: items.filter((i) => i.upcoming).slice(-upcomingLimit),
+    recent: items.filter((i) => !i.upcoming).slice(0, recentLimit),
+  };
 }
 
-export async function page(lang: Lang, name: 'home' | 'research' | 'cv') {
+export async function page(lang: Lang, name: 'home' | 'about' | 'research' | 'cv') {
   const entry = await getEntry('pages', `${lang}/${name}`);
   if (!entry) throw new Error(`Missing src/content/pages/${lang}/${name}.md`);
   return entry;

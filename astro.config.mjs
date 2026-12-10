@@ -7,9 +7,4 @@ export default defineConfig({
   site: 'https://saskiathomi.ch',
   trailingSlash: 'ignore',
   markdown: { processor: satteri({ hastPlugins: [pageSections] }) },
-  redirects: {
-    '/about': '/',
-    '/en/about': '/en/',
-    '/fr/about': '/fr/',
-  },
 });

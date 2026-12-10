@@ -1,0 +1,33 @@
+---
+// About me: the long introduction, translated in src/content/pages/<lang>/about.md, beside the portrait.
+import { Image } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import portrait from '../assets/portrait.jpg';
+import { page } from '../lib/content';
+import { path, t, type Lang } from '../i18n';
+
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const entry = await page(lang, 'about');
+const { Content } = await render(entry);
+---
+<Base lang={lang} route="/about/" title={entry.data.title} current="about">
+  <div class="page">
+    <header class="page-head">
+      <h1 class="page-title">{entry.data.title}</h1>
+    </header>
+    <div class="rail-grid about-page">
+      <div class="rail">
+        <figure class="portrait about-portrait">
+          <Image src={portrait} alt="Saskia Thomi" widths={[240, 400, 640]} sizes="(min-width: 76em) 17rem, (min-width: 64em) 15rem, 11rem" />
+        </figure>
+      </div>
+      <div class="prose about">
+        <Content />
+        <p class="about-contact"><a class="btn" href={path(lang, '/contact/')}><Icon name="mail" /> {t(lang, 'contact')}</a></p>
+      </div>
+    </div>
+  </div>
+</Base>

@@ -10,6 +10,7 @@ export function path(lang: Lang, p: string): string {
 }
 
 export const nav = [
+  { key: 'about', href: '/about/' },
   { key: 'research', href: '/research/' },
   { key: 'publications', href: '/publications/' },
   { key: 'talks', href: '/talks/' },
@@ -32,7 +33,7 @@ const strings = {
   contact: { de: 'Kontakt für Referate & Medien', en: 'Contact for talks & media', fr: 'Contact pour conférences & médias' },
   email: { de: 'E-Mail', en: 'Email', fr: 'E-mail' },
   profile: { de: 'Profil Uni Freiburg', en: 'University of Fribourg profile', fr: 'Profil Université de Fribourg' },
-  profileShort: { de: 'Unifr-Profil', en: 'Unifr profile', fr: 'Profil Unifr' },
+  profileShort: { de: 'Universität Freiburg', en: 'University of Fribourg', fr: 'Université de Fribourg' },
   links: { de: 'Profile', en: 'Profiles', fr: 'Profils' },
   contactTitle: { de: 'Kontakt', en: 'Contact', fr: 'Contact' },
   contactIntro: {
@@ -67,8 +68,9 @@ const strings = {
   back_home: { de: 'Zur Startseite', en: 'Back to the home page', fr: 'Retour à l’accueil' },
   currently: { de: 'Derzeit', en: 'Currently', fr: 'Actuellement' },
   recent: { de: 'Aktuell & demnächst', en: 'Recent & upcoming', fr: 'Récent & à venir' },
-  about: { de: 'Über mich', en: 'About', fr: 'À propos' },
+  about: { de: 'Über mich', en: 'About me', fr: 'À propos' },
   upcoming: { de: 'Demnächst', en: 'Upcoming', fr: 'À venir' },
+  latest: { de: 'Zuletzt', en: 'Recent', fr: 'Récemment' },
   all: { de: 'Alle anzeigen', en: 'See all', fr: 'Tout afficher' },
   kind_publication: { de: 'Publikation', en: 'Publication', fr: 'Publication' },
   kind_talk: { de: 'Referat', en: 'Talk', fr: 'Conférence' },

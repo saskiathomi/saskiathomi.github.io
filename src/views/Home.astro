@@ -1,18 +1,24 @@
 ---
 import { Image } from 'astro:assets';
-import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import ProfileMark from '../components/ProfileMark.astro';
 import portrait from '../assets/portrait.jpg';
-import { formatDate, news, page } from '../lib/content';
+import { formatDate, news, page, type NewsItem } from '../lib/content';
 import { path, t, type Lang } from '../i18n';
 import { site } from '../site';
 
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
 const home = await page(lang, 'home');
-const { Content } = await render(home);
-const items = await news(lang, 4);
+const { upcoming, recent } = await news(lang);
+// The tagline breaks after its dash: the fields on the first line, the focus on the second.
+const [field, focus] = (home.data.tagline ?? '').split(/ – (.*)/s);
+// Two plain groups, newest first: what is still ahead, then what just happened. A group with nothing in it is left out.
+const groups: { id: string; label: string; items: NewsItem[]; ahead: boolean }[] = [
+  { id: 'upcoming', label: t(lang, 'upcoming'), items: upcoming, ahead: true },
+  { id: 'latest', label: t(lang, 'latest'), items: recent, ahead: false },
+].filter((g) => g.items.length > 0);
 ---
 <Base lang={lang} route="/">
   <section class="home" aria-labelledby="name">
@@ -21,16 +27,17 @@ const items = await news(lang, 4);
         <Image src={portrait} alt="Saskia Thomi" widths={[240, 400, 640]} sizes="(min-width: 76em) 17rem, (min-width: 64em) 15rem, (min-width: 40em) 11rem, 6.5rem" loading="eager" fetchpriority="high" />
       </figure>
       <ul class="profile-links" aria-label={t(lang, 'links')}>
-        <li><a href={path(lang, '/cv/')}><Icon name="cv" /> {t(lang, 'cv')}</a></li>
-        <li><a href={site.orcid}><Icon name="orcid" /> ORCID</a></li>
-        <li><a href={site.unifr}><Icon name="institution" /> {t(lang, 'profileShort')}</a></li>
+        <li><a href={site.unifr}><ProfileMark name="institution" /> {t(lang, 'profileShort')}</a></li>
+        <li><a href={site.linkedin}><ProfileMark name="linkedin" /> LinkedIn</a></li>
+        <li><a href={site.orcid}><ProfileMark name="orcid" /> ORCID</a></li>
+        <li><a href={path(lang, '/cv/')}><ProfileMark name="cv" /> {t(lang, 'cv')}</a></li>
       </ul>
     </div>
     <div class="home-name">
       <h1 id="name">Dr. Saskia Thomi</h1>
     </div>
     <div class="home-intro">
-      <p class="tagline">{home.data.tagline}</p>
+      <p class="tagline">{focus ? <>{field} –<br />{focus}</> : field}</p>
       {home.data.currently && (
         <div class="currently">
           <h2 class="stamp">{t(lang, 'currently')}</h2>
@@ -39,31 +46,31 @@ const items = await news(lang, 4);
       )}
       <div class="home-actions">
         <a class="btn" href={path(lang, '/contact/')}><Icon name="mail" /> {t(lang, 'contact')}</a>
+        <a class="text-action more-link" href={path(lang, '/about/')}>{t(lang, 'about')} <Icon name="arrow" /></a>
       </div>
     </div>
-    <section class="home-news" aria-labelledby="recent">
-      <h2 id="recent" class="stamp home-news-title">{t(lang, 'recent')}</h2>
-      <ul class="news">
-        {items.map((item) => (
-          <li class="news-item">
-            <p class="date">
-              <time datetime={item.date.toISOString().slice(0, 10)}>{formatDate(item.date, lang)}</time>
-              {' · '}{t(lang, item.kind)}
-              {item.upcoming && <>{' · '}<span class="upcoming">{t(lang, 'upcoming')}</span></>}
-            </p>
-            <h3 class="news-title">
-              {item.href ? <a href={item.href}>{item.title}</a> : item.title}
-            </h3>
-            {item.where && <p class="record-where">{item.where}</p>}
-          </li>
-        ))}
-      </ul>
-    </section>
   </section>
-  <section class="about" aria-labelledby="about">
-    <div class="about-grid">
-      <h2 id="about" class="section-title">{t(lang, 'about')}</h2>
-      <div class="prose"><Content /></div>
-    </div>
-  </section>
+  <div class="home-news" role="region" aria-label={t(lang, 'recent')}>
+    {groups.map((group) => (
+      <section class={`news-group${group.ahead ? ' news-group--ahead' : ''}`} aria-labelledby={`news-${group.id}`}>
+        <h2 id={`news-${group.id}`} class="section-title">{group.label}</h2>
+        <ul class="records">
+          {group.items.map((item) => (
+            <li class="record record--row">
+              <p class="date record-date">
+                <time datetime={item.date.toISOString().slice(0, 10)}>{formatDate(item.date, lang)}</time>
+                <span class="record-kind">{t(lang, item.kind)}</span>
+              </p>
+              <div>
+                <h3 class="record-title">
+                  {item.href ? <a class="record-link" href={item.href}>{item.title}</a> : item.title}
+                </h3>
+                {item.where && <p class="record-where">{item.where}</p>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
 </Base>

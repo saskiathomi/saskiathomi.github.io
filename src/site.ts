@@ -4,6 +4,7 @@ export const site = {
   email: 'saskia.thomi@unifr.ch',
   orcid: 'https://orcid.org/0009-0000-1676-4476',
   unifr: 'https://www.unifr.ch/directory/en/people/113526/e9cc2',
+  linkedin: 'https://www.linkedin.com/in/saskia-thomi-21ba82250/',
   // The contact form (/contact/) is delivered by FormSubmit (formsubmit.co), which forwards each message to this address.
   // The very first message sends an activation email to the address; after a click on its link, messages arrive normally.
   form: 'https://formsubmit.co/saskia.thomi@unifr.ch',
